@@ -16,13 +16,14 @@
 .hk-kid b{font-family:Quicksand,Nunito,system-ui,sans-serif;font-weight:700;font-size:1rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .hk-kid small{font-family:Quicksand,Nunito,system-ui,sans-serif;font-weight:600;font-size:.68rem;color:#6a5f80;white-space:nowrap}
 .hk-row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.hk-crs{font-size:1.5rem;line-height:1;font-family:'Noto Color Emoji','Apple Color Emoji','Segoe UI Emoji',sans-serif}
 </style><script>
 (function(){
   var inHub=false; try{ inHub = window.parent!==window && !!window.parent.document.getElementById('stage'); }catch(e){}
   document.addEventListener('click',function(e){
     var b=e.target.closest&&e.target.closest('#hubHomeBtn'); if(!b) return;
     e.preventDefault(); e.stopPropagation();
-    if(inHub) window.parent.postMessage({hub:'home'},'*'); else location.href='index.html';
+    if(inHub) window.parent.postMessage({hub:'courses'},'*'); else location.href='index.html#pick';
   },true);
   document.addEventListener('click',function(e){
     var b=e.target.closest&&e.target.closest('.hk-kid'); if(!b||!inHub) return;
@@ -34,8 +35,12 @@
     var k=K.list.filter(function(x){return x.id===K.cur})[0]||K.list[0];
     slots.forEach(function(sl){ if(!inHub){ sl.remove(); return; } var b=document.createElement('button'); b.type='button'; b.className='hk-kid'; b.setAttribute('aria-label','Bé đang học: '+k.name+'. Bấm để đổi bé');
       var a=document.createElement('span'); a.className='hk-av'; a.textContent=k.av; var t=document.createElement('span'); t.className='hk-t'; var n=document.createElement('b'); n.textContent=k.name; var sm=document.createElement('small'); sm.textContent='đổi bé'; t.appendChild(n); t.appendChild(sm); b.appendChild(a); b.appendChild(t); sl.replaceWith(b); }); }
-  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',fill); else fill();
-  try{ new MutationObserver(function(){ if(document.querySelector('.hk-kidslot')) fill(); }).observe(document.documentElement,{childList:true,subtree:true}); }catch(e){}
+  /* nút đổi khoá học (như Duolingo): hiện biểu tượng khoá đang học */
+  var CI={'on-tieng-anh':'🇬🇧','toan':'🧮','co-vua':'🦉','the-luat':'⚽'}, cf=(location.pathname.split('/').pop()||'').replace('.html',''), ci=CI[cf]||'📚';
+  function badge(){ var b=document.getElementById('hubHomeBtn'); if(!b||b.getAttribute('data-cb')) return; b.setAttribute('data-cb','1'); b.innerHTML='<span class="hk-crs" aria-hidden="true">'+ci+'</span>'; b.setAttribute('aria-label','Đổi khoá học'); b.title='Đổi khoá học'; }
+  function both(){ badge(); fill(); }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',both); else both();
+  try{ new MutationObserver(function(){ badge(); if(document.querySelector('.hk-kidslot')) fill(); }).observe(document.documentElement,{childList:true,subtree:true}); }catch(e){}
 })();
 </script>
 

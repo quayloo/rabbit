@@ -130,14 +130,38 @@ body { font-weight: 600; background: var(--page) radial-gradient(circle at 108% 
 .instb span { flex: 1; font-size: .9rem; line-height: 1.35; }
 .instb button { border: 0; border-radius: 999px; font-weight: 800; font-family: inherit; min-height: 40px; padding: 0 14px; background: #8b7cf6; color: #fff; }
 .instb #instx { background: #f1eeff; color: #5b4bc4; padding: 0 12px; }
+/* ===== 01/12/2026: bỏ màn hình chính; bảng chọn khoá học thả xuống như Duolingo ===== */
+.sheetbg { position: fixed; inset: 0; z-index: 55; background: rgba(0,0,0,.45); }
+.sheetbg[hidden], .sheet[hidden] { display: none !important; }
+.sheet { position: fixed; z-index: 60; top: 0; left: 0; right: 0; max-width: 560px; margin: 0 auto; max-height: 90vh; overflow: auto; background: #fff; border-radius: 0 0 26px 26px; padding: calc(14px + env(safe-area-inset-top, 0px)) 16px 18px; box-sizing: border-box; box-shadow: 0 10px 30px rgba(0,0,0,.18); animation: shdown .2s ease-out; }
+@keyframes shdown { from { transform: translateY(-24px); opacity: 0; } }
+.sheet .hello h1 { font-size: 1.5rem; } .sheet .hello p { margin: 2px 0 0; }
+.hello { display: flex; align-items: center; gap: 8px; } .hello > div { flex: 1; } .shx { font-size: 1.2rem; font-weight: 900; color: #777; }
+.sheet .grid { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.sheet .card { min-height: 0; padding: 6px 2px; align-items: center; text-align: center; gap: 6px; background: none; border-radius: 16px; }
+.sheet .card .ic { width: 66px; height: 58px; border-radius: 16px; background: var(--c); font-size: 2rem; font-family: "Noto Color Emoji", "Apple Color Emoji", "Segoe UI Emoji", sans-serif; }
+.sheet .card .tx b { font-size: .95rem; } .sheet .card .tx small, .sheet .tag { display: none; }
+.sheet .card.last { box-shadow: none; } .sheet .card.last .ic { box-shadow: 0 0 0 3px #fff, 0 0 0 6px #1cb0f6; }
+.sheet .note { margin: 0; }
 </style>
 
-<div class="app">
+<div class="sheetbg" id="sheetbg" hidden></div>
+<div class="app sheet" id="sheet" hidden role="dialog" aria-label="Chọn khoá học">
   <header class="hello">
-    <div><h1>Bé học <span>mỗi ngày</span></h1>
-    <p id="hi">Chạm vào một ô để vào học.</p></div>
-    <button class="fsbtn" id="fsBtn" aria-label="Toàn màn hình" title="Toàn màn hình"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+    <div><h1>Khoá học</h1>
+    <p id="hi"></p></div>
+    <button class="fsbtn" id="fsBtn" aria-label="Toàn màn hình" title="Toàn màn hình"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:block"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button><button class="fsbtn shx" id="shX" aria-label="Đóng">✕</button>
   </header>
+  <div class="grid">
+    <a class="card" style="--c:#7c66f0" href="on-tieng-anh.html" data-id="boe" data-top="#f4f1ff">
+      <span class="ic">🇬🇧</span><span class="tx"><b>Tiếng Anh</b><small>Unit · âm · 700+ từ</small></span><span class="go">›</span></a>
+    <a class="card" style="--c:#21a376" href="toan.html" data-id="toan">
+      <span class="ic">🧮</span><span class="tx"><b>Toán</b><small>Cộng trừ nhẩm · 10 cấp</small></span><span class="go">›</span></a>
+    <a class="card" style="--c:#3b8de0" href="co-vua.html" data-id="co" data-top="#f4f1ff">
+      <span class="ic">🦉</span><span class="tx"><b>Cờ vua</b><small>Học cờ từ dễ đến khó</small></span><span class="go">›</span></a>
+    <a class="card" style="--c:#f0743e" href="the-luat.html" data-id="luat" data-top="#f4f1ff">
+      <span class="ic">⚽</span><span class="tx"><b>Bóng đá</b><small>Luật & kỹ năng</small></span><span class="go">›</span></a>
+  </div>
   <div class="instb" id="instb" hidden><span id="instt">📲 Cài <b>Bé Học</b> lên màn hình chính để mở nhanh như app thật</span><button id="instbtn">Cài đặt</button><button id="instx" aria-label="Ẩn">✕</button></div>
 
   <section class="kids" aria-label="Bé đang học">
@@ -153,18 +177,8 @@ body { font-weight: 600; background: var(--page) radial-gradient(circle at 108% 
     </div>
   </section>
 
-  <div class="grid">
-    <a class="card" style="--c:#21a376" href="toan.html" data-id="toan">
-      <span class="ic">🧮</span><span class="tx"><b>Tính nhanh</b><small>Cộng trừ nhẩm · 10 cấp</small></span><span class="go">›</span></a>
-    <a class="card" style="--c:#7c66f0" href="on-tieng-anh.html" data-id="boe" data-top="#f4f1ff">
-      <span class="ic">🐰</span><span class="tx"><b>Tiếng Anh</b><small>Unit · âm · 700+ từ</small></span><span class="go">›</span></a>
-    <a class="card" style="--c:#3b8de0" href="co-vua.html" data-id="co" data-top="#f4f1ff">
-      <span class="ic">🦉</span><span class="tx"><b>Cờ vua</b><small>Học cờ từ dễ đến khó</small></span><span class="go">›</span></a>
-    <a class="card" style="--c:#f0743e" href="the-luat.html" data-id="luat" data-top="#f4f1ff">
-      <span class="ic">⚽</span><span class="tx"><b>Bóng Đá Nhí</b><small>Luật & kỹ năng</small></span><span class="go">›</span></a>
-  </div>
 
-  <p class="note" id="note">Trong mỗi trò, bấm nút 🏠 ở góc trên bên trái để quay về đây. Mỗi bé có tiến độ riêng, lưu trên chính máy đang chơi.</p>
+  <p class="note" id="note">Mỗi bé có tiến độ riêng, lưu trên chính máy đang dùng.</p>
 </div>
 <div class="stage" id="stage" hidden><iframe id="frame" title="Trò chơi" allow="autoplay; microphone; fullscreen 'none'"></iframe></div>
 
@@ -229,16 +243,29 @@ body { font-weight: 600; background: var(--page) radial-gradient(circle at 108% 
     if (!fromPop) { try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {} }
     markLast(); renderKids();
   }
+  /* bảng chọn khoá học (thay cho màn hình chính) */
+  const sheet = document.getElementById('sheet'), sheetbg = document.getElementById('sheetbg');
+  function showSheet(kids){ markLast(); renderKids(); sheet.hidden = false; sheetbg.hidden = false; setPanel(!!kids); sheet.scrollTop = 0; }
+  function hideSheet(){ sheet.hidden = true; sheetbg.hidden = true; setPanel(false); try { frame.contentWindow.focus(); } catch (e) {} }
+  sheetbg.addEventListener('click', hideSheet);
+  document.getElementById('shX').addEventListener('click', hideSheet);
+  const hrefOf = id => { const c = document.querySelector(`.card[data-id="${id}"]`); return c ? c.getAttribute('href') : 'on-tieng-anh.html'; };
+  function reloadCur(){ hideSheet(); if (current) openApp(current, false); }
+  /* nút Quay lại của điện thoại: lần 1 mở bảng khoá học, lần 2 thoát */
   window.addEventListener('popstate', () => {
     const h = location.hash.slice(1);
-    if (h && document.querySelector(`.card[href="${h}.html"]`)) openApp(h + '.html', false); else closeApp(true);
+    if (h && h !== 'pick' && document.querySelector(`.card[href="${h}.html"]`)) { openApp(h + '.html', false); return; }
+    if (!current) return;
+    if (sheet.hidden) { showSheet(false); try { history.pushState({ app: current }, '', '#' + current.replace('.html', '')); } catch (e) {} }
+    else hideSheet();
   });
   window.addEventListener('message', e => {
     if (e.source !== frame.contentWindow || !e.data || typeof e.data !== 'object') return;
-    if (e.data.hub === 'home') closeApp(false);
+    if (e.data.hub === 'home') showSheet(false);
     else if (e.data.hub === 'fs') toggleFs();
     else if (e.data.hub === 'hello') syncFs();
-    else if (e.data.hub === 'kids') { closeApp(false); setPanel(true); window.scrollTo(0, 0); kbar.focus(); }
+    else if (e.data.hub === 'kids') showSheet(true);
+    else if (e.data.hub === 'courses') showSheet(false);
   });
 
   // đánh dấu trò vừa chơi gần nhất để bé dễ quay lại
@@ -246,7 +273,7 @@ body { font-weight: 600; background: var(--page) radial-gradient(circle at 108% 
     let last = null;
     try { last = localStorage.getItem('last'); } catch (e) {}
     document.querySelectorAll('.card').forEach(a => {
-      a.classList.toggle('last', a.dataset.id === last);
+      a.classList.toggle('last', current ? a.getAttribute('href') === current : a.dataset.id === last);
       const t = a.querySelector('.tag'); if (t) t.remove();
       if (a.dataset.id === last) a.querySelector('.tx').insertAdjacentHTML('beforeend', '<span class="tag">● Vừa chơi</span>');
     });
@@ -255,7 +282,8 @@ body { font-weight: 600; background: var(--page) radial-gradient(circle at 108% 
     a.addEventListener('click', e => {
       try { localStorage.setItem('last', a.dataset.id); } catch (err) {}
       if (a.target === '_blank') return;
-      e.preventDefault(); if (!isFull()) goFull(); openApp(a.getAttribute('href'), true);
+      e.preventDefault(); if (!isFull()) goFull(); hideSheet();
+      const href = a.getAttribute('href'); if (href !== current) { openApp(href, false); try { history.replaceState({ app: href }, '', '#' + href.replace('.html', '')); } catch (err) {} }
     });
   });
 
@@ -276,7 +304,7 @@ body { font-weight: 600; background: var(--page) radial-gradient(circle at 108% 
     krow.innerHTML = K.list.map(k => `<button type="button" class="kid" role="radio" aria-checked="${k.id === K.cur}" data-id="${k.id}"><span class="av">${k.av}</span>${esc(k.name)}</button>`).join('') +
       `<button type="button" class="kid edit" data-id="~">✏️ Sửa</button>` + (K.list.length < 8 ? `<button type="button" class="kid add" data-id="+">＋ Thêm bé</button>` : '');
     const h = new Date().getHours(), g = h < 11 ? 'Chào buổi sáng' : h < 18 ? 'Chào buổi chiều' : 'Chào buổi tối';
-    document.getElementById('hi').innerHTML = `${g}, <b>${esc(cur.name)}</b>! Chạm vào một ô để vào học.`;
+    document.getElementById('hi').innerHTML = `${g}, <b>${esc(cur.name)}</b>! Chọn khoá học nhé.`;
   }
   const kpanel = document.getElementById('kpanel'), kbar = document.getElementById('kbar');
   const setPanel = v => { kpanel.hidden = !v; kbar.setAttribute('aria-expanded', v); if (!v) kform.hidden = true; };
@@ -290,20 +318,20 @@ body { font-weight: 600; background: var(--page) radial-gradient(circle at 108% 
   krow.addEventListener('click', e => { const b = e.target.closest('.kid'); if (!b) return;
     if (b.dataset.id === '+') { openForm(null); return; }
     if (b.dataset.id === '~') { const K = getKids(); openForm(K.list.find(k => k.id === K.cur)); return; }
-    const K = getKids(); K.cur = b.dataset.id; putKids(K); renderKids(); setPanel(false); });
+    const K = getKids(); const ch = K.cur !== b.dataset.id; K.cur = b.dataset.id; putKids(K); renderKids(); setPanel(false); if (ch) reloadCur(); });
   document.getElementById('kavs').addEventListener('click', e => { const b = e.target.closest('[data-av]'); if (!b) return; pickAv = b.dataset.av; document.querySelectorAll('#kavs button').forEach(x => x.setAttribute('aria-pressed', x === b)); });
   document.getElementById('kCancel').addEventListener('click', () => { kform.hidden = true; });
   document.getElementById('kSave').addEventListener('click', () => { const name = kname.value.trim().slice(0, 16); if (!name) { kmsg.textContent = 'Nhập tên của bé nhé.'; kname.focus(); return; }
     const K = getKids();
     if (editing) { const k = K.list.find(x => x.id === editing.id); if (k) { k.name = name; k.av = pickAv; } }
     else { let n = 2; while (K.list.some(k => k.id === 'k' + n)) n++; const id = 'k' + n; try { localStorage.removeItem(kidKey(id)); } catch (e) {} K.list.push({ id, name, av: pickAv }); K.cur = id; }
-    putKids(K); renderKids(); setPanel(false); });
+    putKids(K); renderKids(); setPanel(false); reloadCur(); });
   kname.addEventListener('keydown', e => { if (e.key === 'Enter') document.getElementById('kSave').click(); });
   kdel.addEventListener('click', () => { if (!editing) return;
     if (!kdel.classList.contains('arm')) { kdel.classList.add('arm'); kdel.textContent = 'Bấm lần nữa: xoá hết tiến độ của ' + editing.name; return; }
     const K = getKids(), id = editing.id; K.list = K.list.filter(k => k.id !== id); if (K.cur === id) K.cur = K.list[0].id;
     try { localStorage.removeItem(kidKey(id)); Object.keys(localStorage).filter(k => k.startsWith('toan:' + id + ':') || k.startsWith('eng:' + id + ':')).forEach(k => localStorage.removeItem(k)); } catch (e) {}
-    putKids(K); kform.hidden = true; renderKids(); });
+    putKids(K); kform.hidden = true; renderKids(); reloadCur(); });
   renderKids();
   markLast();
   /* cài lên màn hình chính (PWA) */
@@ -320,8 +348,14 @@ body { font-weight: 600; background: var(--page) radial-gradient(circle at 108% 
     document.getElementById('instx').onclick = () => { box.hidden = true; try { localStorage.setItem('boe:noinst', '1'); } catch (e) {} };
     addEventListener('appinstalled', () => { box.hidden = true; });
   })();
+  /* mở thẳng khoá học: theo địa chỉ (#on-tieng-anh…) hoặc khoá học vừa học, mặc định Tiếng Anh */
   const h0 = location.hash.slice(1);
-  if (h0 && document.querySelector(`.card[href="${h0}.html"]`)) { try { history.replaceState(null, '', location.pathname); history.pushState({}, '', '#' + h0); } catch (e) {} openApp(h0 + '.html', false); }
+  let first = h0 && h0 !== 'pick' && document.querySelector(`.card[href="${h0}.html"]`) ? h0 + '.html' : null;
+  if (!first) { let last = null; try { last = localStorage.getItem('last'); } catch (e) {} first = hrefOf(last || 'boe'); }
+  try { localStorage.setItem('last', document.querySelector(`.card[href="${first}"]`).dataset.id); } catch (e) {}
+  try { history.replaceState(null, '', location.pathname + location.search); history.pushState({ app: first }, '', '#' + first.replace('.html', '')); } catch (e) {}
+  openApp(first, false);
+  if (h0 === 'pick') showSheet(false);
 })();
 </script>
 
