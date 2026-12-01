@@ -986,6 +986,9 @@ body { background: #fff; background-image: none; }
 .gtx { display: flex; flex-direction: column; gap: 4px; } .gtx b { font-size: 1.2rem; font-weight: 700; border-bottom: 2px dashed #d6d6e0; padding-bottom: 2px; } .gtx small { color: #8a8a9a; font-size: 1.02rem; font-weight: 600; }
 .gpic { width: 48px; height: 48px; flex: none; display: grid; place-items: center; } .gpic img, .gpic svg { width: 48px; height: 48px; } .gpic .emo { font-size: 2rem; }
 .gfoot { padding: 18px 0 28px; } .gfoot .btn { width: 100%; }
+body { overflow-x: clip; } .ppath, .pathwrap { overflow-x: clip; }
+.pdeco .figw, .pdeco > * { width: 58px !important; height: 58px !important; overflow: hidden; }
+.bnav button { font-size: .78rem; gap: 2px; } .bnav button span { font-size: 1.7rem; }
 .gpic .sw { width: 36px; height: 36px; border-radius: 50%; display: block; background: var(--c); }
 </style>
 
@@ -2569,7 +2572,6 @@ function pathScreen(tab){
   Sfx.musicOn();
   tab = tab || 'u';
   const back = () => go(pathScreen, tab);
-  const segs = `<div class="ptab" role="tablist"><button role="tab" aria-selected="${tab === 'u'}" data-a="tab" data-v="u">Bài trên lớp</button><button role="tab" aria-selected="${tab === 'p'}" data-a="tab" data-v="p">Âm &amp; vần</button></div>`;
   let body = '';
   const cu = curUnit();
   if (tab === 'u') {
@@ -2585,14 +2587,13 @@ function pathScreen(tab){
     </div>
     ${tab === 'u' ? `<div class="ubanner" id="ubn" style="--c:${cu.c};--d:${cu.d}" data-u="${cu.id}"><span><small id="ubk">${esc(cu.name.toUpperCase())}</small><b id="ubt">${esc(cu.sub)}</b></span><button class="ubg" data-a="guide" aria-label="Sổ tay Unit: từ và câu chính">${PIC_IC.guide}</button></div>` : ''}
     ${!(S.log[t] > 0) && Object.keys(S.w).length ? `<div class="sleepy"><span class="ch">${CHAR.cloud}</span><p><b>Mây Ngủ Gật</b> bay đến rồi! Học một bài là mây bay đi ngay.</p></div>` : ''}
-    <button class="revp" data-a="today">${due ? `<span class="ch revbug">${CHAR.bug}</span>` : '<span>🔁</span>'}<b>Ôn tập hôm nay</b><small>${due ? `Bọ Quên đang giữ ${due} từ – ôn để giành lại!` : 'spelling · sight words · âm'}</small><i>›</i></button>` + segs + `<div class="pathwrap">${body}</div>` + (TTS ? '' : '<p class="note">🔇 Trình xem này chưa đọc được tiếng Anh. Hãy mở bằng Chrome để bé nghe được phát âm.</p>') + `<button class="pfab" id="pfab" hidden aria-label="Về bài đang học">↓</button>` + navBar(0);
+    <button class="revp" data-a="today">${due ? `<span class="ch revbug">${CHAR.bug}</span>` : '<span>🔁</span>'}<b>Ôn tập hôm nay</b><small>${due ? `Bọ Quên đang giữ ${due} từ – ôn để giành lại!` : 'spelling · sight words · âm'}</small><i>›</i></button>` + `<div class="pathwrap">${body}</div>` + (TTS ? '' : '<p class="note">🔇 Trình xem này chưa đọc được tiếng Anh. Hãy mở bằng Chrome để bé nghe được phát âm.</p>') + `<button class="pfab" id="pfab" hidden aria-label="Về bài đang học">↓</button>` + navBar(tab === 'p' ? 1 : 0);
   navOn();
   on('today', () => go(daily));
   on('kid', () => go(kidsScreen));
   on('parents', () => go(parents));
   on('guide', () => go(unitGuide, UBY(document.getElementById('ubn').dataset.u), back));
   $app.querySelectorAll('.pmochi').forEach(m => { m.style.cursor = 'pointer'; m.onclick = () => go(wardrobe); });
-  on('tab', b => go(pathScreen, b.dataset.v));
   on('cl', b => go(clLesson, clList().find(x => x.id === b.dataset.id)));
   /* bấm một nút trên lộ trình → hiện thẻ bên dưới (như Duolingo); bấm BẮT ĐẦU / ÔN LẠI mới vào bài */
   const closePop = () => { const p = $app.querySelector('.ppop'); if (p) p.remove(); $app.querySelectorAll('.pn.sel').forEach(x => x.classList.remove('sel')); };
@@ -2705,8 +2706,8 @@ function phPathHtml(){
   });
   return `<div class="ppath">${out}</div>`;
 }
-const navBar = a => `<nav class="bnav">${[['home', '🏠', 'Học'], ['play', '🎲', 'Chơi']].map(([k, ic, t], i) => `<button data-a="nav" data-v="${k}" aria-current="${i === a}" aria-label="${t}"><span>${ic}</span></button>`).join('')}</nav>`;
-function navOn(){ on('nav', b => { const v = b.dataset.v; if (v === 'home') go(home); else if (v === 'path') go(pathScreen); else go(playzone); }); }
+const navBar = a => `<nav class="bnav">${[['home', '📚', 'Bài trên lớp'], ['ph', '🔤', 'Âm & vần'], ['play', '🎲', 'Chơi']].map(([k, ic, t], i) => `<button data-a="nav" data-v="${k}" aria-current="${i === a}"><span>${ic}</span>${t}</button>`).join('')}</nav>`;
+function navOn(){ on('nav', b => { const v = b.dataset.v; if (v === 'home') go(home); else if (v === 'ph') go(pathScreen, 'p'); else if (v === 'path') go(pathScreen); else go(playzone); }); }
 
 /* ================= Mục tiêu mỗi ngày ================= */
 const goalTime = () => S.set.goalMode !== 'count';
@@ -2814,7 +2815,7 @@ function playzone(){
       <button style="--c:${B.c}" data-a="boss"><span class="ce">${B.e}</span><b>Boss tuần</b><small>${bwon ? 'Đã hạ ' + B.n + '! 🏆' : 'Hạ ' + B.n + ' để nhận đồ hiếm'}</small>${bwon ? '<span class="done">✓ Thắng</span>' : ''}</button></div>` + questsHtml() +
     (feat ? `<div class="feat" style="--c:${feat.c}"><span class="fic">${feat.icon}</span><div class="ftx"><small>TRÒ CỦA HÔM NAY</small><b>${feat.name}</b><span>${feat.d}</span></div>
       <button class="btn" style="--c:#fff;--d:rgba(0,0,0,.18);color:var(--ink)" data-a="feat">Chơi ngay · Cấp ${glvCur(feat.id) + 1}</button></div>` : talk('Bé học thêm vài từ để mở các trò chơi nhé!')) +
-    `<div class="sech">Tất cả trò chơi <small>${free.length}/${GZ.length} đã mở</small></div><div class="glist2">${GZ.map(row).join('')}</div>` + navBar(1);
+    `<div class="sech">Tất cả trò chơi <small>${free.length}/${GZ.length} đã mở</small></div><div class="glist2">${GZ.map(row).join('')}</div>` + navBar(2);
   navOn();
   on('feat', () => playGame(feat, () => go(playzone)));
   on('wd', () => go(wardrobe, null, () => go(playzone))); on('book', () => go(book)); on('topics', () => go(topics));
