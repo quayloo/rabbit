@@ -940,6 +940,53 @@ body { background: #fff; background-image: none; }
 .ptab { background: #f4f4f8; }
 .ubig { border-radius: 18px; }
 
+/* 01/12/2026 chiều · lộ trình theo ảnh Duolingo */
+.hero .hk-t, .hero .kidbar b, .hero .kidbar small { display: none; }
+.hero .kidbar { padding: 0; border: 0; background: none; } .hero .kidbar .av, .hero .hk-kid .hk-av { width: 46px; height: 46px; font-size: 1.7rem; }
+.hero .chipc { border: 0; background: none; font-size: 1.15rem; font-weight: 900; }
+.ubanner { position: sticky; z-index: 34; display: flex; align-items: stretch; margin: 10px 0 4px; border-radius: 18px; background: var(--c); box-shadow: 0 5px 0 var(--d); color: #fff; overflow: hidden; transition: background .25s; }
+.ubanner > span { flex: 1; padding: 12px 16px; display: flex; flex-direction: column; gap: 2px; min-width: 0; } .ubanner small { font-weight: 900; opacity: .85; letter-spacing: .04em; font-size: .82rem; } .ubanner b { font-family: var(--display); font-size: 1.2rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ubg { border: 0; border-left: 2px solid rgba(0,0,0,.15); background: transparent; color: #fff; width: 62px; display: grid; place-items: center; } .ubg svg { width: 30px; height: 30px; }
+.psep { display: flex; align-items: center; gap: 12px; margin: 26px 4px 6px; } .psep.first { margin: 0; } .psep i { flex: 1; height: 2px; background: #e5e5ee; } .psep span { font-weight: 900; color: #9a9aab; font-size: 1.05rem; text-align: center; }
+.prib span { font-size: .9rem; color: #a6a6b6; }
+.pn { width: 72px; height: 64px; border-radius: 50%; background: var(--c, var(--lilac)); box-shadow: 0 7px 0 var(--d, var(--lilac-d)); color: #fff; }
+.pn svg { width: 32px; height: 32px; } .pn.done svg { opacity: .9; }
+.pn.done { background: var(--c); } .pn.cur { width: 72px; height: 64px; animation: none; }
+.pn.lock, .pn.open { background: #e5e5ee; box-shadow: 0 7px 0 #c9c9d6; color: #afafbf; filter: none; opacity: 1; }
+.pn.open { color: var(--c); }
+.pn.k-sight, .pn.k-chat, .pn.k-read, .pn.k-chant, .pn.k-test { border-radius: 50%; border: 0; width: 72px; height: 64px; }
+.pn.k-test:not(.lock) { --c: #ffc800; --d: #e0a600; }
+.pn.k-chest { width: 84px; height: 72px; background: none; box-shadow: none; border-radius: 0; } .pn.k-chest svg { width: 84px; height: 72px; } .pn.k-chest.lock { filter: grayscale(1); opacity: .55; } .pn.k-chest:not(.done)::after { content: none; }
+.pn.k-jump { background: #00c9a0; box-shadow: 0 7px 0 #00a07e; color: #fff; }
+.pn.sel { transform: translateY(3px); box-shadow: 0 4px 0 var(--d, #c9c9d6); }
+.pn.lock.sel { box-shadow: 0 4px 0 #c9c9d6; }
+.pwrap.cur::before { width: 98px; height: 98px; background: none; border: 7px solid #e5e5ee; box-sizing: border-box; animation: none; transform: translateY(4px); }
+.pgo { color: var(--c, var(--lilac-d)); font-size: 1rem; letter-spacing: .04em; border: 2px solid #e5e5ee; box-shadow: none; border-radius: 14px; padding: 8px 14px; position: relative; margin-bottom: 14px; }
+.pgo::after { content: ''; position: absolute; left: 50%; bottom: -9px; width: 14px; height: 14px; background: #fff; border-right: 2px solid #e5e5ee; border-bottom: 2px solid #e5e5ee; transform: translateX(-50%) rotate(45deg); }
+.pgo.jmp { color: #00a07e; }
+.ppop { position: relative; margin: -4px 4px 4px; padding: 18px 18px 16px; border-radius: 20px; background: var(--c, var(--lilac)); color: #fff; display: flex; flex-direction: column; gap: 6px; animation: popin .18s ease-out; }
+.ppop::before { content: ''; position: absolute; top: -9px; left: calc(50% + var(--ax, 0px)); width: 18px; height: 18px; background: inherit; transform: translateX(-50%) rotate(45deg); border-radius: 3px; }
+.ppop b { font-family: var(--display); font-size: 1.25rem; } .ppop small { font-size: 1rem; font-weight: 700; opacity: .92; }
+.ppop.lock { background: #f4f4f8; color: #6f6f80; border: 2px solid #e5e5ee; } .ppop.lock b { color: #4b4b5c; }
+.ppb { margin-top: 8px; border: 0; border-radius: 16px; background: #fff; color: var(--d, var(--lilac-d)); font: 900 1.1rem/1 var(--display); letter-spacing: .05em; padding: 15px; box-shadow: 0 5px 0 rgba(0,0,0,.18); }
+.ppb:active { transform: translateY(3px); box-shadow: 0 2px 0 rgba(0,0,0,.18); }
+@keyframes popin { from { opacity: 0; transform: translateY(-6px); } }
+.pfab { position: fixed; right: max(14px, calc(50vw - 266px)); bottom: calc(92px + env(safe-area-inset-bottom)); z-index: 41; width: 58px; height: 58px; border-radius: 16px; border: 2px solid #e5e5ee; border-bottom-width: 4px; background: #fff; color: #1cb0f6; font-size: 1.8rem; font-weight: 900; }
+.pfab[hidden] { display: none; }
+.bnav button { padding: 8px 0; border: 2px solid transparent; } .bnav button span { font-size: 2rem; }
+.bnav button[aria-current="true"] { background: #e9f6ff; border-color: #84d8ff; }
+.gtop { display: flex; padding: 4px 0; } .gx { border: 0; background: none; font-size: 1.8rem; color: #afafbf; padding: 4px 8px; }
+.ghero { display: flex; flex-direction: column; align-items: center; text-align: center; padding: 4px 0 20px; border-bottom: 2px solid #ededf3; }
+.ghero .gmochi { position: static; width: 120px; height: 130px; } .ghero small { margin-top: 10px; font-weight: 900; letter-spacing: .06em; color: #4b4b5c; } .ghero h2 { margin: 4px 0 0; font-family: var(--display); font-size: 1.6rem; }
+.gsec { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: 18px 0 6px; } .gsec h3 { margin: 0 0 4px; color: #1cb0f6; font-family: var(--display); font-weight: 900; letter-spacing: .04em; font-size: 1.05rem; }
+.gb { display: flex; align-items: center; gap: 12px; max-width: 92%; text-align: left; border: 2px solid #e5e5ee; border-radius: 18px; background: #fff; padding: 12px 16px; font: inherit; color: #3c3c4c; position: relative; margin-left: 10px; }
+.gb::before { content: ''; position: absolute; left: -9px; top: 18px; width: 14px; height: 14px; background: #fff; border-left: 2px solid #e5e5ee; border-bottom: 2px solid #e5e5ee; transform: rotate(45deg); }
+.gb.lit { border-color: #84d8ff; background: #f2fbff; }
+.gspk { color: #1cb0f6; flex: none; } .gspk svg { width: 28px; height: 28px; }
+.gtx { display: flex; flex-direction: column; gap: 4px; } .gtx b { font-size: 1.2rem; font-weight: 700; border-bottom: 2px dashed #d6d6e0; padding-bottom: 2px; } .gtx small { color: #8a8a9a; font-size: 1.02rem; font-weight: 600; }
+.gpic { width: 48px; height: 48px; flex: none; display: grid; place-items: center; } .gpic img, .gpic svg { width: 48px; height: 48px; } .gpic .emo { font-size: 2rem; }
+.gfoot { padding: 18px 0 28px; } .gfoot .btn { width: 100%; }
+.gpic .sw { width: 36px; height: 36px; border-radius: 50%; display: block; background: var(--c); }
 </style>
 
 <div id="app"></div>
@@ -2522,58 +2569,125 @@ function pathScreen(tab){
   Sfx.musicOn();
   tab = tab || 'u';
   const back = () => go(pathScreen, tab);
-  const cu = curUnit(), ex = PATH_U && UBY(PATH_U) && !unitLocked(UBY(PATH_U)) ? UBY(PATH_U) : cu;
   const segs = `<div class="ptab" role="tablist"><button role="tab" aria-selected="${tab === 'u'}" data-a="tab" data-v="u">Bài trên lớp</button><button role="tab" aria-selected="${tab === 'p'}" data-a="tab" data-v="p">Âm &amp; vần</button></div>`;
   let body = '';
+  const cu = curUnit();
   if (tab === 'u') {
-    body = UNITS.map(u => {
-      const nodes = pathNodes(u), nd = nodes.filter(nodeDone).length, lock = unitLocked(u), done = unitDone(u.id) && nd === nodes.length;
-      if (u !== ex) return `<button class="ubn ${lock ? 'lock' : done ? 'done' : ''}" data-a="u" data-id="${u.id}" style="--c:${u.c};--d:${u.d}"><span><small>${u.name.toUpperCase()} · ${lock ? 'CHƯA MỞ' : done ? 'ĐÃ XONG' : nd + '/' + nodes.length + ' BÀI'}</small><b>${esc(u.sub)}</b></span><i>${lock ? '🔒' : done ? '🏆' : u.icon}</i></button>`;
-      return `<div class="ubig" style="--c:${u.c};--d:${u.d}"><div class="ubt"><span><small>${u.name.toUpperCase()} · ${u === cu ? 'ĐANG HỌC' : 'ÔN LẠI'}</small><b>${esc(u.sub)}</b></span><button class="uvoc" data-a="voc" data-id="${u.id}">📚 Từ vựng</button></div><div class="ubar"><i style="width:${nd / nodes.length * 100}%"></i></div><small class="ucnt">⭐ ${nd}/${nodes.length} bài</small></div>` + pathNodesHtml(u, nodes);
-    }).join('') + (clList().length ? `<div class="sech">📝 Bài mới bố mẹ thêm</div>` + clList().map(L => `<button class="ubn clrow" data-a="cl" data-id="${L.id}" style="--c:#8b7cf6;--d:#5b4bc4"><span><small>${L.words.length} TỪ · ${L.sents.length} CÂU · LUYỆN ${L.n || 0} LẦN</small><b>${esc(L.name)}</b></span><i>📝</i></button>`).join('') : '');
+    body = UNITS.map((u, ui) => `<div class="psep ${ui ? '' : 'first'}" data-sec="${u.id}">${ui ? `<i></i><span>${unitLocked(u) ? '🔒 ' : ''}${esc(u.name)} · ${esc(u.sub)}</span><i></i>` : ''}</div>` + pathNodesHtml(u, pathNodes(u), unitLocked(u))).join('')
+      + (clList().length ? `<div class="sech">📝 Bài mới bố mẹ thêm</div>` + clList().map(L => `<button class="ubn clrow" data-a="cl" data-id="${L.id}" style="--c:#8b7cf6;--d:#5b4bc4"><span><small>${L.words.length} TỪ · ${L.sents.length} CÂU · LUYỆN ${L.n || 0} LẦN</small><b>${esc(L.name)}</b></span><i>📝</i></button>`).join('') : '');
   } else body = phPathHtml();
   const t = today(), due = dueAll().length;
   $app.innerHTML = `<div class="hero">
       <div style="display:flex;align-items:center;gap:8px;min-width:0">
-        ${inHub ? `<button class="ib" id="hubHomeBtn" aria-label="Về Bé học mỗi ngày">${ICON.home}</button><button class="hk-kid" aria-label="Bé đang học: ${esc(curKid().name)}. Bấm để đổi bé"><span class="hk-av">${curKid().av}</span><span class="hk-t"><b>${esc(curKid().name)}</b><small>đổi bé</small></span></button>` : `<button class="kidbar" data-a="kid"><span class="av">${curKid().av}</span><b>${esc(curKid().name)}</b><small>${KIDS.list.length > 1 ? 'Đổi bé ▾' : '＋ Thêm bé'}</small></button>`}
+        ${inHub ? `<button class="ib" id="hubHomeBtn" aria-label="Về Bé học mỗi ngày">${ICON.home}</button><button class="hk-kid" aria-label="Bé đang học: ${esc(curKid().name)}. Bấm để đổi bé"><span class="hk-av">${curKid().av}</span><span class="hk-t"><b>${esc(curKid().name)}</b><small>đổi bé</small></span></button>` : `<button class="kidbar" data-a="kid" aria-label="Bé đang học: ${esc(curKid().name)}. Bấm để đổi bé"><span class="av">${curKid().av}</span><b>${esc(curKid().name)}</b><small>${KIDS.list.length > 1 ? 'Đổi bé ▾' : '＋ Thêm bé'}</small></button>`}
       </div>
       <div class="stats"><span class="chipc" title="Chuỗi ngày học">🔥 ${S.streak.last >= t - 1 ? S.streak.n : 0}</span><span class="chipc" title="Sao">⭐ ${S.stars}</span><button class="ib par ${needBackup() ? 'dot' : ''}" data-a="parents" aria-label="Góc bố mẹ">👨‍👩‍👦</button></div>
     </div>
+    ${tab === 'u' ? `<div class="ubanner" id="ubn" style="--c:${cu.c};--d:${cu.d}" data-u="${cu.id}"><span><small id="ubk">${esc(cu.name.toUpperCase())}</small><b id="ubt">${esc(cu.sub)}</b></span><button class="ubg" data-a="guide" aria-label="Sổ tay Unit: từ và câu chính">${PIC_IC.guide}</button></div>` : ''}
     ${!(S.log[t] > 0) && Object.keys(S.w).length ? `<div class="sleepy"><span class="ch">${CHAR.cloud}</span><p><b>Mây Ngủ Gật</b> bay đến rồi! Học một bài là mây bay đi ngay.</p></div>` : ''}
-    <button class="revp" data-a="today">${due ? `<span class="ch revbug">${CHAR.bug}</span>` : '<span>🔁</span>'}<b>Ôn tập hôm nay</b><small>${due ? `Bọ Quên đang giữ ${due} từ – ôn để giành lại!` : 'spelling · sight words · âm'}</small><i>›</i></button>` + segs + `<div class="pathwrap">${body}</div>` + (TTS ? '' : '<p class="note">🔇 Trình xem này chưa đọc được tiếng Anh. Hãy mở bằng Chrome để bé nghe được phát âm.</p>') + navBar(0);
+    <button class="revp" data-a="today">${due ? `<span class="ch revbug">${CHAR.bug}</span>` : '<span>🔁</span>'}<b>Ôn tập hôm nay</b><small>${due ? `Bọ Quên đang giữ ${due} từ – ôn để giành lại!` : 'spelling · sight words · âm'}</small><i>›</i></button>` + segs + `<div class="pathwrap">${body}</div>` + (TTS ? '' : '<p class="note">🔇 Trình xem này chưa đọc được tiếng Anh. Hãy mở bằng Chrome để bé nghe được phát âm.</p>') + `<button class="pfab" id="pfab" hidden aria-label="Về bài đang học">↓</button>` + navBar(0);
   navOn();
   on('today', () => go(daily));
   on('kid', () => go(kidsScreen));
   on('parents', () => go(parents));
+  on('guide', () => go(unitGuide, UBY(document.getElementById('ubn').dataset.u), back));
   $app.querySelectorAll('.pmochi').forEach(m => { m.style.cursor = 'pointer'; m.onclick = () => go(wardrobe); });
   on('tab', b => go(pathScreen, b.dataset.v));
-  on('u', b => { const u = UBY(b.dataset.id); if (unitLocked(u)) { Sfx.boing(); toast(`Học xong <b>${UNITS[UNITS.indexOf(u) - 1].name}</b> để mở nhé!`); return; } PATH_U = u.id; go(pathScreen, 'u'); });
-  on('voc', b => go(unitHome, UBY(b.dataset.id)));
   on('cl', b => go(clLesson, clList().find(x => x.id === b.dataset.id)));
+  /* bấm một nút trên lộ trình → hiện thẻ bên dưới (như Duolingo); bấm BẮT ĐẦU / ÔN LẠI mới vào bài */
+  const closePop = () => { const p = $app.querySelector('.ppop'); if (p) p.remove(); $app.querySelectorAll('.pn.sel').forEach(x => x.classList.remove('sel')); };
+  PATH_CLOSE = closePop;
   on('pn', b => {
-    if (b.dataset.k === 'g') { const g = PHG.find(x => x.id === b.dataset.id), l = +b.dataset.l; if (b.classList.contains('lock')) { Sfx.boing(); toast('Làm xong bài trước đã nhé!'); return; } return phStart(g, 'g', l, back); }
-    const u = UBY(b.dataset.u), n = pathNodes(u).find(x => x.id === b.dataset.id);
-    if (b.classList.contains('lock')) { Sfx.boing(); toast('Bé làm xong <b>bài đang sáng</b> trước nhé!'); return; }
-    runNode(n, back);
+    const was = b.classList.contains('sel'); closePop(); if (was) return;
+    Sfx.tap();
+    let name, sub, lock = b.classList.contains('lock'), done = b.classList.contains('done'), run, col = b.getAttribute('style') || '';
+    if (b.dataset.k === 'g') { const g = PHG.find(x => x.id === b.dataset.id), l = +b.dataset.l; name = `${g.name} · Cấp ${l + 1}`; sub = `Âm ${g.letters.join(' ')}`; run = () => phStart(g, 'g', l, back); if (lock) sub = 'Bé làm xong bài phía trên để mở khoá nhé!'; }
+    else {
+      const u = UBY(b.dataset.u), n = pathNodes(u).find(x => x.id === b.dataset.id);
+      name = nodeName(n); sub = nodeSub(n); run = () => runNode(n, back);
+      if (lock) sub = unitLocked(u) ? `Học xong ${UNITS[UNITS.indexOf(u) - 1].name} để mở nhé!` : 'Bé làm xong các bài phía trên để mở khoá nhé!';
+      if (!col.includes('--c')) col = `--c:${u.c};--d:${u.d}`;
+    }
+    b.classList.add('sel');
+    const row = b.closest('.prow'), off = +(b.dataset.off || 0);
+    row.insertAdjacentHTML('afterend', `<div class="ppop ${lock ? 'lock' : ''}" style="${col};--ax:${off}px"><b>${esc(name)}</b><small>${sub}</small>${lock ? '' : `<button class="ppb" data-a="ppgo">${done ? 'ÔN LẠI' : 'BẮT ĐẦU'}</button>`}</div>`);
+    const pop = $app.querySelector('.ppop'); const pb = pop.querySelector('.ppb'); if (pb) pb.onclick = e => { e.stopPropagation(); closePop(); run(); };
+    const r = pop.getBoundingClientRect(); if (r.bottom > innerHeight - 90) window.scrollBy({ top: r.bottom - innerHeight + 110, behavior: 'smooth' });
   });
-  on('jump', b => { const u = UBY(b.dataset.u); jumpTest(u, +b.dataset.l, back); });
-  const cur = $app.querySelector('.pn.cur'); if (cur) later(() => cur.scrollIntoView({ block: 'center', behavior: 'smooth' }), 120);
+  on('jump', b => { closePop(); const u = UBY(b.dataset.u); jumpTest(u, +b.dataset.l, back); });
+  const fab = document.getElementById('pfab'); fab.onclick = () => { const c = $app.querySelector('.pn.cur'); if (c) c.scrollIntoView({ block: 'center', behavior: 'smooth' }); };
+  const ub = document.getElementById('ubn'), hero = $app.querySelector('.hero'); if (ub) ub.style.top = (hero.getBoundingClientRect().height - 1) + 'px';
+  if (!window.__pathScrollOn) { window.__pathScrollOn = true; window.addEventListener('scroll', () => pathScrollUpd(), { passive: true }); window.addEventListener('resize', () => pathScrollUpd(), { passive: true });
+    document.addEventListener('pointerdown', e => { if (PATH_CLOSE && !e.target.closest('.ppop, .pn')) PATH_CLOSE(); }, true); }
+  const cur = $app.querySelector('.pn.cur'); if (cur) later(() => { cur.scrollIntoView({ block: 'center' }); pathScrollUpd(); }, 60); else later(pathScrollUpd, 60);
+}
+let PATH_CLOSE = null;
+/* băng Unit dính đầu đổi theo phần đang xem; nút nổi đưa về bài đang học */
+function pathScrollUpd(){
+  const fab = document.getElementById('pfab'); if (!fab) return;
+  const ub = document.getElementById('ubn'), lim = (ub || $app.querySelector('.hero')).getBoundingClientRect().bottom + 6;
+  if (ub) {
+    let su = null, sl = 0;
+    $app.querySelectorAll('[data-sec], .prib[data-l]').forEach(el => { if (el.getBoundingClientRect().top <= lim) { if (el.dataset.sec) { su = el.dataset.sec; sl = 0; } else sl = +el.dataset.l; } });
+    const u = UBY(su) || UNITS[0], key = u.id + ':' + sl;
+    if (ub.dataset.k !== key) { ub.dataset.k = key; ub.dataset.u = u.id; ub.style.setProperty('--c', u.c); ub.style.setProperty('--d', u.d);
+      document.getElementById('ubk').textContent = `${u.name.toUpperCase()} · CẤP ${Math.min(sl, 2) + 1}`; document.getElementById('ubt').textContent = u.sub; }
+  }
+  const c = $app.querySelector('.pn.cur');
+  if (!c) { fab.hidden = true; return; }
+  const r = c.getBoundingClientRect(), vis = r.top > lim && r.bottom < innerHeight - 80;
+  fab.hidden = vis; fab.textContent = r.top <= lim ? '↑' : '↓';
+}
+function unitGuide(u, back){
+  back = back || (() => go(home));
+  const bub = (en, vi, p) => `<button class="gb" data-t="${esc(en)}"><span class="gspk">${PIC_IC.spk}</span><span class="gtx"><b>${esc(en)}</b>${vi ? `<small>${esc(vi)}</small>` : ''}</span>${p ? `<span class="gpic">${p}</span>` : ''}</button>`;
+  $app.innerHTML = `<div class="gtop"><button class="gx" data-a="x" aria-label="Đóng">✕</button></div>
+    <div class="ghero"><div class="gmochi pmochi wave">${mochiDressed()}</div><small>${esc(u.name.toUpperCase())}</small><h2>${esc(u.sub)}</h2></div>
+    <div class="gsec" style="--c:${u.c}"><h3>TỪ VỰNG CHÍNH</h3>${u.W.map(w => bub(w.en, w.vi, hasPic(w) ? pic(w) : '')).join('')}</div>
+    ${u.S.length ? `<div class="gsec"><h3>MẪU CÂU CHÍNH</h3>${u.S.map(x => bub(x.plain, '', x.pic ? picCode(x.pic) : '')).join('')}</div>` : ''}
+    ${u.Q.length ? `<div class="gsec"><h3>HỎI – ĐÁP</h3>${u.Q.map(q => bub(q.q, '→ ' + q.a, '')).join('')}</div>` : ''}
+    <div class="gfoot"><button class="btn" style="--c:var(--lilac);--d:var(--lilac-d)" data-a="sk">Luyện riêng từng kỹ năng ›</button></div>`;
+  on('x', back);
+  on('sk', () => go(unitHome, u));
+  $app.querySelectorAll('.gb').forEach(b => b.onclick = () => { b.classList.add('lit'); later(() => b.classList.remove('lit'), 700); speak(b.dataset.t, { rate: .85 }); });
 }
 function toast(html){ const old = document.querySelector('.toast'); if (old) old.remove(); const t = document.createElement('div'); t.className = 'toast'; t.innerHTML = html; $app.appendChild(t); later(() => t.remove(), 2200); }
-function pathNodesHtml(u, nodes){
-  const cur = nodes.find(n => !nodeDone(n)), curL = cur ? (cur.kind === 'skill' || cur.kind === 'bonus' || cur.kind === 'mix' ? cur.l : 3) : 3;
+const LVN = ['Cấp 1 · Từ vựng', 'Cấp 2 · Câu', 'Cấp 3 · Hỏi – đáp & truyện'];
+const PIC_IC = {
+  star: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.5L12 17.5l-5.8 3.05 1.1-6.5-4.7-4.6 6.5-.95z" fill="currentColor" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>',
+  book: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"><path d="M3 5h7a2 2 0 0 1 2 2v13a2 2 0 0 0-2-2H3zM21 5h-7a2 2 0 0 0-2 2v13a2 2 0 0 1 2-2h7z" fill="currentColor" fill-opacity=".25"/></svg>',
+  music: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17V5l11-2v12" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round"/><circle cx="6.5" cy="17.5" r="3.2" fill="currentColor"/><circle cx="17.5" cy="15.5" r="3.2" fill="currentColor"/></svg>',
+  chat: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3.5h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-8l-5 4v-4H4a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2z" fill="currentColor"/></svg>',
+  eye: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1.5 12S5.5 5 12 5s10.5 7 10.5 7-4 7-10.5 7S1.5 12 1.5 12z" fill="currentColor"/><circle cx="12" cy="12" r="3.6" fill="var(--c, #7c5cff)"/></svg>',
+  trophy: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h10v6a5 5 0 0 1-10 0zM7 5H4a3 3 0 0 0 3.2 4.6M17 5h3a3 3 0 0 1-3.2 4.6" fill="currentColor" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M10.5 14h3v4h-3zM7.5 21h9" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" fill="currentColor"/></svg>',
+  lock: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10.5" rx="2.6" fill="currentColor"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5" fill="none" stroke="currentColor" stroke-width="2.8"/></svg>',
+  ff: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5l9 7-9 7zM12 5l9 7-9 7z" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>',
+  guide: '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="5" y="3" width="15" height="18" rx="2.5" fill="currentColor" fill-opacity=".2"/><path d="M9 8h7M9 12h7M9 16h5M3 7h3M3 12h3M3 17h3"/></svg>',
+  spk: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.5v5h4l5 4v-13l-5 4z" fill="currentColor"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>'
+};
+const CHEST_SVG = (open) => `<svg viewBox="0 0 80 70" aria-hidden="true"><rect x="8" y="${open ? 30 : 26}" width="64" height="38" rx="6" fill="#b5651d" stroke="#7a3f0c" stroke-width="3"/><rect x="8" y="${open ? 30 : 26}" width="64" height="9" fill="#e0a34a"/>${open ? '<path d="M10 30 L16 6 H64 L70 30 Z" fill="#c8782b" stroke="#7a3f0c" stroke-width="3" stroke-linejoin="round"/><ellipse cx="40" cy="31" rx="24" ry="5" fill="#ffd54a"/>' : '<path d="M8 28 Q8 8 24 8 H56 Q72 8 72 28 Z" fill="#c8782b" stroke="#7a3f0c" stroke-width="3" stroke-linejoin="round"/>'}<rect x="34" y="${open ? 36 : 24}" width="12" height="14" rx="3" fill="#ffd54a" stroke="#7a3f0c" stroke-width="2.5"/></svg>`;
+const nodeSvg = n => n.kind === 'mix' ? (n.it.story ? PIC_IC.book : PIC_IC.star) : ({ chant: PIC_IC.music, chat: PIC_IC.chat, read: PIC_IC.book, sight: PIC_IC.eye, test: PIC_IC.trophy }[n.kind] || PIC_IC.star);
+function nodeSub(n){
+  if (n.kind === 'mix') { const cnt = pathNodes(n.u).filter(x => x.kind === 'mix' && x.l === n.l).length; return `${LVN[n.l]} · Bài ${n.i + 1}/${cnt}`; }
+  return { chant: 'Vè tiếng Anh: Mochi đọc, bé đọc lại theo nhịp', chat: 'Trò chuyện với Mochi bằng giọng nói', read: 'Đọc truyện cùng Mochi và Mèo Mun', sight: 'Sight words của Unit', test: 'Kiểm tra cuối Unit – thắng Nhóc Rối Chữ!', chest: 'Rương quà khi học xong Unit', skill: '', bonus: 'Trò chơi thưởng' }[n.kind] || '';
+}
+function pathNodesHtml(u, nodes, ulock){
+  const nx = ulock ? null : nodes.find(n => !nodeDone(n)), cur = u === curUnit() ? nx : null, curL = nx ? (nx.kind === 'skill' || nx.kind === 'bonus' || nx.kind === 'mix' ? nx.l : 3) : 3;
   const deco = u.W.filter(hasPic); let k = 0, out = '';
-  const LVN = ['Cấp 1 · Từ vựng', 'Cấp 2 · Câu', 'Cấp 3 · Hỏi – đáp & truyện'];
-  nodes.forEach((n, i) => {
-    if ((n.kind === 'skill' && n.s.k === SK[0].k) || (n.kind === 'mix' && n.i === 0)) out += `<div class="prib"><i></i><span>${LVN[n.l]}${n.l > 0 && n.l > curL && S.set.jump !== false ? `<button class="pjump" data-a="jump" data-u="${u.id}" data-l="${n.l}">⚡ Nhảy cóc</button>` : ''}</span><i></i></div>`;
-    const done = nodeDone(n), isCur = n === cur, st = done ? 'done' : isCur ? 'cur' : (S.set.openAll ? 'open' : 'lock');
-    const off = PATH_OFF[k % 8], d = n.kind === 'test' ? null : deco.length && k % 3 === 1 ? deco[(k * 7 + UNITS.indexOf(u)) % deco.length] : null; k++;
-    const stars = n.kind === 'skill' && done ? `<span class="pst">${'★'.repeat(lvStars(u.id, n.s.k, n.l))}${'☆'.repeat(3 - lvStars(u.id, n.s.k, n.l))}</span>` : '';
-    const col = n.kind === 'skill' ? `--c:${n.s.c};--d:${n.s.d}` : n.kind === 'mix' ? `--c:${u.c};--d:${u.d}` : '';
-    const lab = n.kind !== 'skill' ? `<span class="plab">${nodeName(n)}</span>` : stars;
-    out += `<div class="prow">${n.kind === 'test' && !done ? `<span class="pvil ch" style="${off > 0 ? 'left' : 'right'}:4%" title="Nhóc Rối Chữ">${CHAR.nhoc}</span>` : ''}${d ? `<span class="pdeco" style="${off > 0 ? 'left' : 'right'}:6%">${pic(d)}</span>` : ''}<div class="pcol" style="transform:translateX(${off}px)">
-      ${isCur ? `<span class="pgo">BẮT ĐẦU · ${esc(nodeName(n)).toUpperCase()}</span>` : ''}
-      <span class="pwrap ${isCur ? 'cur' : ''}"><button class="pn k-${n.kind} ${st}" style="${col}" data-a="pn" data-u="${u.id}" data-id="${n.id}" aria-label="${esc(nodeName(n))}"><span class="pi">${done && (n.kind === 'skill' || n.kind === 'mix') ? '✓' : st === 'lock' && n.kind !== 'skill' ? nodeIcon(n) : nodeIcon(n)}</span></button>${isCur ? `<span class="pmochi wave ${off > 0 ? 'L' : ''}">${mochiDressed()}</span>` : ''}</span>${lab}</div></div>`;
+  nodes.forEach(n => {
+    const first = (n.kind === 'skill' && n.s.k === SK[0].k) || (n.kind === 'mix' && n.i === 0);
+    if (first) out += `<div class="prib" data-l="${n.l}"><i></i><span>${LVN[n.l]}</span><i></i></div>`;
+    const done = !ulock && nodeDone(n), isCur = n === cur, st = done ? 'done' : isCur ? 'cur' : !ulock && (n === nx || S.set.openAll) ? 'open' : 'lock';
+    const jump = first && !ulock && st === 'lock' && n.l > 0 && n.l > curL && S.set.jump !== false;
+    const off = PATH_OFF[k % 8], d = n.kind === 'test' || n.kind === 'chest' ? null : deco.length && k % 4 === 2 ? deco[(k * 7 + UNITS.indexOf(u)) % deco.length] : null; k++;
+    const col = n.kind === 'test' ? '' : `--c:${u.c};--d:${u.d}`;
+    const btn = n.kind === 'chest'
+      ? `<button class="pn k-chest ${st}" data-a="pn" data-u="${u.id}" data-id="${n.id}" data-off="${off}" aria-label="${esc(nodeName(n))}">${CHEST_SVG(done)}</button>`
+      : jump ? `<button class="pn k-jump" data-a="jump" data-u="${u.id}" data-l="${n.l}" aria-label="Học vượt lên ${LVN[n.l]}">${PIC_IC.ff}</button>`
+      : `<button class="pn k-${n.kind} ${st}" style="${col}" data-a="pn" data-u="${u.id}" data-id="${n.id}" data-off="${off}" aria-label="${esc(nodeName(n))}">${st === 'lock' ? PIC_IC.lock : nodeSvg(n)}</button>`;
+    out += `<div class="prow">${n.kind === 'test' && !done && !ulock ? `<span class="pvil ch" style="${off > 0 ? 'left' : 'right'}:4%" title="Nhóc Rối Chữ">${CHAR.nhoc}</span>` : ''}${d ? `<span class="pdeco" style="${off > 0 ? 'left' : 'right'}:6%">${pic(d)}</span>` : ''}<div class="pcol" style="transform:translateX(${off}px)">
+      ${isCur ? '<span class="pgo">BẮT ĐẦU</span>' : jump ? '<span class="pgo jmp">HỌC VƯỢT?</span>' : ''}
+      <span class="pwrap ${isCur ? 'cur' : ''}">${btn}${isCur ? `<span class="pmochi wave ${off > 0 ? 'L' : ''}">${mochiDressed()}</span>` : ''}</span></div></div>`;
   });
   return `<div class="ppath">${out}</div>`;
 }
@@ -2586,12 +2700,12 @@ function phPathHtml(){
     [0, 1, 2].forEach(l => {
       const done = phStars(g.id, l) >= 2, isCur = !done && !curFound && open; if (isCur) curFound = true;
       const st = done ? 'done' : isCur ? 'cur' : 'lock', off = PATH_OFF[k++ % 8];
-      out += `<div class="prow"><div class="pcol" style="transform:translateX(${off}px)">${isCur ? `<span class="pgo">BẮT ĐẦU · CẤP ${l + 1}</span>` : ''}<span class="pwrap ${isCur ? 'cur' : ''}"><button class="pn k-skill ${st}" style="--c:${g.c || '#ff7a59'};--d:${g.d || '#e05a3a'}" data-a="pn" data-k="g" data-id="${g.id}" data-l="${l}" aria-label="${esc(g.name)} cấp ${l + 1}"><span class="pi lt">${done ? '✓' : esc(g.letters[l % g.letters.length])}</span></button>${isCur ? `<span class="pmochi wave ${off > 0 ? 'L' : ''}">${mochiDressed()}</span>` : ''}</span>${done ? `<span class="pst">${'★'.repeat(phStars(g.id, l))}${'☆'.repeat(3 - phStars(g.id, l))}</span>` : ''}</div></div>`;
+      out += `<div class="prow"><div class="pcol" style="transform:translateX(${off}px)">${isCur ? '<span class="pgo">BẮT ĐẦU</span>' : ''}<span class="pwrap ${isCur ? 'cur' : ''}"><button class="pn k-skill ${st}" style="--c:${g.c || '#ff7a59'};--d:${g.d || '#e05a3a'}" data-a="pn" data-k="g" data-id="${g.id}" data-l="${l}" aria-label="${esc(g.name)} cấp ${l + 1}">${st === 'lock' ? PIC_IC.lock : `<span class="pi lt">${esc(g.letters[l % g.letters.length])}</span>`}</button>${isCur ? `<span class="pmochi wave ${off > 0 ? 'L' : ''}">${mochiDressed()}</span>` : ''}</span></div></div>`;
     });
   });
   return `<div class="ppath">${out}</div>`;
 }
-const navBar = a => `<nav class="bnav">${[['home', '🏠', 'Học'], ['play', '🎲', 'Chơi']].map(([k, ic, t], i) => `<button data-a="nav" data-v="${k}" aria-current="${i === a}"><span>${ic}</span>${t}</button>`).join('')}</nav>`;
+const navBar = a => `<nav class="bnav">${[['home', '🏠', 'Học'], ['play', '🎲', 'Chơi']].map(([k, ic, t], i) => `<button data-a="nav" data-v="${k}" aria-current="${i === a}" aria-label="${t}"><span>${ic}</span></button>`).join('')}</nav>`;
 function navOn(){ on('nav', b => { const v = b.dataset.v; if (v === 'home') go(home); else if (v === 'path') go(pathScreen); else go(playzone); }); }
 
 /* ================= Mục tiêu mỗi ngày ================= */
