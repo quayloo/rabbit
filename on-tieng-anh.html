@@ -2578,7 +2578,7 @@ function pathScreen(tab){
     body = UNITS.map((u, ui) => `<div class="psep ${ui ? '' : 'first'}" data-sec="${u.id}">${ui ? `<i></i><span>${unitLocked(u) ? '🔒 ' : ''}${esc(u.name)} · ${esc(u.sub)}</span><i></i>` : ''}</div>` + pathNodesHtml(u, pathNodes(u), unitLocked(u))).join('')
       + (clList().length ? `<div class="sech">📝 Bài mới bố mẹ thêm</div>` + clList().map(L => `<button class="ubn clrow" data-a="cl" data-id="${L.id}" style="--c:#8b7cf6;--d:#5b4bc4"><span><small>${L.words.length} TỪ · ${L.sents.length} CÂU · LUYỆN ${L.n || 0} LẦN</small><b>${esc(L.name)}</b></span><i>📝</i></button>`).join('') : '');
   } else body = phPathHtml();
-  const t = today(), due = dueAll().length;
+  const t = today();
   $app.innerHTML = `<div class="hero">
       <div style="display:flex;align-items:center;gap:8px;min-width:0">
         ${inHub ? `<button class="ib" id="hubHomeBtn" aria-label="Về Bé học mỗi ngày">${ICON.home}</button><button class="hk-kid" aria-label="Bé đang học: ${esc(curKid().name)}. Bấm để đổi bé"><span class="hk-av">${curKid().av}</span><span class="hk-t"><b>${esc(curKid().name)}</b><small>đổi bé</small></span></button>` : `<button class="kidbar" data-a="kid" aria-label="Bé đang học: ${esc(curKid().name)}. Bấm để đổi bé"><span class="av">${curKid().av}</span><b>${esc(curKid().name)}</b><small>${KIDS.list.length > 1 ? 'Đổi bé ▾' : '＋ Thêm bé'}</small></button>`}
@@ -2587,9 +2587,8 @@ function pathScreen(tab){
     </div>
     ${tab === 'u' ? `<div class="ubanner" id="ubn" style="--c:${cu.c};--d:${cu.d}" data-u="${cu.id}"><span><small id="ubk">${esc(cu.name.toUpperCase())}</small><b id="ubt">${esc(cu.sub)}</b></span><button class="ubg" data-a="guide" aria-label="Sổ tay Unit: từ và câu chính">${PIC_IC.guide}</button></div>` : ''}
     ${!(S.log[t] > 0) && Object.keys(S.w).length ? `<div class="sleepy"><span class="ch">${CHAR.cloud}</span><p><b>Mây Ngủ Gật</b> bay đến rồi! Học một bài là mây bay đi ngay.</p></div>` : ''}
-    <button class="revp" data-a="today">${due ? `<span class="ch revbug">${CHAR.bug}</span>` : '<span>🔁</span>'}<b>Ôn tập hôm nay</b><small>${due ? `Bọ Quên đang giữ ${due} từ – ôn để giành lại!` : 'spelling · sight words · âm'}</small><i>›</i></button>` + `<div class="pathwrap">${body}</div>` + (TTS ? '' : '<p class="note">🔇 Trình xem này chưa đọc được tiếng Anh. Hãy mở bằng Chrome để bé nghe được phát âm.</p>') + `<button class="pfab" id="pfab" hidden aria-label="Về bài đang học">↓</button>` + navBar(tab === 'p' ? 1 : 0);
+    ` + `<div class="pathwrap">${body}</div>` + (TTS ? '' : '<p class="note">🔇 Trình xem này chưa đọc được tiếng Anh. Hãy mở bằng Chrome để bé nghe được phát âm.</p>') + `<button class="pfab" id="pfab" hidden aria-label="Về bài đang học">↓</button>` + navBar(tab === 'p' ? 1 : 0);
   navOn();
-  on('today', () => go(daily));
   on('kid', () => go(kidsScreen));
   on('parents', () => go(parents));
   on('guide', () => go(unitGuide, UBY(document.getElementById('ubn').dataset.u), back));
@@ -3559,7 +3558,7 @@ function gameRound(words, n, done, title, bonus, focus, opt = {}){
     i++; if (q0.nofb) later(next, ok ? 700 : 1200); else feedback(ok ? 'ok' : hinted ? 'hi' : 'no', q0, showT, next);
   }
   const quitTo = opt.quit || done;
-  const head = (txt) => (sess ? playTop(sess.i - 1 + i / qs.length, sess.n, quitTo, S.stars) : playTop(i, qs.length, quitTo, S.stars)) + talk(txt, '', !qs[i] ? null : LISTEN_G.has(qs[i].g) ? 'chip' : qs[i].g === 'story' || qs[i].g === 'readpage' ? 'mun' : null);
+  const head = (txt) => (sess ? playTop(sess.i - 1 + i / qs.length, sess.n, quitTo, S.stars) : playTop(i, qs.length, quitTo, S.stars)) + talk(qs[i] && qs[i].rev ? '🐞 <b>Bọ Quên</b> đang giữ từ này! ' + txt : txt, '', !qs[i] ? null : qs[i].rev ? 'bug' : LISTEN_G.has(qs[i].g) ? 'chip' : qs[i].g === 'story' || qs[i].g === 'readpage' ? 'mun' : null);
   const ENG = {
     /* 🎈 Nghe – bắn bóng bay */
     balloon(q, cb){
@@ -4069,7 +4068,8 @@ function mixQs(u, l, it){
   else if (l === 1) it.forEach(s => out.push({ g: 'hearpic', s, u }, { g: 'readpic', s, u }, { g: 'saysent', s, u }, { g: 'build', s, u }));
   else if (it.story) u.stories.forEach(st => st.q.forEach((qq, qi) => out.push({ g: 'story', st, qi, u })));
   else { it.forEach(q => out.push({ g: 'qapic', q, u }, { g: 'answer', q, u })); pickDistinct(u.S, 2).forEach(s => out.push({ g: 'blank', s, u })); }
-  return out.concat(typeReview(l === 0 ? it : [], 2));
+  const ex = l === 0 ? it : [], rv = reviewQs().filter(q => !ex.includes(q.w)).slice(0, 3).map(q => Object.assign(q, { rev: true }));
+  return rv.concat(out, typeReview(ex, 2));
 }
 function mixRun(n, after){
   const u = n.u, l = n.l;
