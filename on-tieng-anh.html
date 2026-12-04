@@ -995,6 +995,53 @@ body { overflow-x: clip; } .ppath, .pathwrap { overflow-x: clip; }
 .pdeco .figw, .pdeco > * { width: 58px !important; height: 58px !important; overflow: hidden; }
 .bnav button { font-size: .78rem; gap: 2px; } .bnav button span { font-size: 1.7rem; }
 .gpic .sw { width: 36px; height: 36px; border-radius: 50%; display: block; background: var(--c); }
+/* ===== Kiểm tra vốn từ ===== */
+.bnav button { position: relative; }
+.bnav .ktbdg { position: absolute; top: 2px; right: 50%; margin-right: -30px; background: #ff9600; color: #fff; border-radius: 8px; padding: 0 5px; font-size: .62rem; line-height: 16px; font-style: normal; font-weight: 900; }
+.ktstrip { display: flex; align-items: center; gap: 12px; width: 100%; margin: 8px 0 2px; border: 2px solid #ffd9a8; background: #fff7ec; border-radius: 16px; padding: 10px 14px; font-family: inherit; text-align: left; color: var(--ink); }
+.ktstrip span { flex: 1; font-weight: 900; } .ktstrip span i { display: block; height: 8px; background: #ffe6c7; border-radius: 4px; margin-top: 6px; overflow: hidden; } .ktstrip span i b { display: block; height: 100%; background: #ff9600; }
+.ktstrip em { font-style: normal; background: #ff9600; box-shadow: 0 3px 0 #d97f00; color: #fff; border-radius: 12px; padding: 8px 12px; font-weight: 900; font-size: .85rem; }
+.ktsum .ktl { display: flex; justify-content: space-between; font-weight: 900; } .ktsum .ktl span { color: #b35f00; }
+.ktb { height: 12px; background: #f0f0f5; border-radius: 6px; overflow: hidden; } .ktb i { display: block; height: 100%; background: #ff9600; }
+.ktsec { font-size: .8rem; font-weight: 900; color: var(--soft); letter-spacing: .04em; margin: 14px 0 6px; }
+.ktlist { display: flex; flex-direction: column; gap: 8px; }
+.ktrow { display: flex; align-items: center; gap: 10px; border: 2px solid var(--line); background: #fff; border-radius: 14px; padding: 10px 12px; font-family: inherit; text-align: left; color: var(--ink); }
+.ktrow.cur { border-color: #ffc27a; background: #fff7ec; }
+.ktrow b { flex: 1; font-weight: 800; } .ktrow em { font-style: normal; font-size: .8rem; font-weight: 800; color: var(--soft); white-space: nowrap; }
+.ktrow em.ok { color: #1b7a3a; background: #e3f7e9; border-radius: 8px; padding: 3px 8px; } .ktrow em.on { color: #b35f00; background: #ffe6c7; border-radius: 8px; padding: 3px 8px; }
+.ktgo { --c: #ff9600; --d: #d97f00; width: 100%; margin-top: 14px; letter-spacing: .04em; }
+.ktrep { display: block; margin: 10px auto 0; font-size: .95rem; }
+.ktlab { font-size: .8rem; font-weight: 900; color: #b35f00; letter-spacing: .04em; margin: 10px 0 4px; }
+.ktq { margin: 0 0 10px; font-size: 1.3rem; font-weight: 900; }
+.ktpr { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.ktvi { font-family: var(--display); font-weight: 800; font-size: 1.4rem; }
+.ktword { font-family: var(--display); font-weight: 900; font-size: 2.4rem; letter-spacing: .02em; padding: 8px 0; }
+.ktcq { font-weight: 800; font-size: 1.15rem; line-height: 1.4; text-align: left; width: 100%; }
+.ktpar { border: 2px dashed #c9b8ff; border-radius: 16px; padding: 12px; display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
+.ktpar > b { color: #5b3fd6; }
+.ktg3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; } .ktg3 .btn { padding: 10px 4px; font-size: 1rem; }
+.ktno { display: block; width: 100%; margin-top: 12px; border: 2px solid var(--line); background: #fff; border-radius: 14px; padding: 10px; font-family: inherit; font-weight: 800; color: var(--ink); }
+[data-a="ktnx"] { width: 100%; margin-top: 12px; }
+.ktin { width: 100%; box-sizing: border-box; min-height: 56px; border: 2px solid var(--line); border-bottom-width: 4px; border-radius: 14px; padding: 8px 14px; font-family: var(--display); font-size: 1.8rem; font-weight: 800; letter-spacing: .06em; text-align: left; display: flex; align-items: center; white-space: pre; overflow: hidden; }
+.ktin i { display: inline-block; width: 3px; height: 1.2em; background: var(--lilac); margin-left: 2px; animation: ktblink 1s steps(1) infinite; }
+@keyframes ktblink { 50% { opacity: 0; } }
+.ktkb { display: flex; flex-direction: column; gap: 6px; width: 100%; } .ktkb > div { display: flex; justify-content: center; gap: 5px; }
+.ktkb .kk { flex: 0 0 calc((100% - 45px) / 10); height: 46px; font-size: 1.3rem; padding: 0; }
+.ktkb .ktsp { flex-basis: calc((100% - 45px) / 2); font-size: 1rem; } .ktkb .kdel { flex-basis: calc((100% - 45px) / 5); }
+.ktvo { font-size: 1.05rem; }
+.ktans { border: 2px solid var(--line); border-radius: 14px; padding: 8px 12px; margin-top: 12px; background: #fff; } .ktans summary { font-weight: 800; color: var(--soft); cursor: pointer; } .ktans p { margin: 8px 0 0; }
+.ktsk { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin-top: 8px; }
+.ktsk div { border: 2px solid var(--line); background: #fff; border-radius: 14px; padding: 8px 4px; text-align: center; } .ktsk small { display: block; font-weight: 800; color: var(--soft); } .ktsk b { font-size: 1.3rem; font-weight: 900; }
+.kttab { border: 2px solid var(--line); border-radius: 14px; overflow: hidden; background: #fff; }
+.kttab details + details { border-top: 1px solid #ededf3; }
+.kttab summary { display: grid; grid-template-columns: 1fr repeat(4, 46px); align-items: center; padding: 8px 10px; font-weight: 800; font-size: .9rem; cursor: pointer; list-style: none; }
+.kttab summary::-webkit-details-marker { display: none; }
+.kttab summary small { display: block; color: var(--soft); font-size: .72rem; } .kttab summary i { font-style: normal; text-align: center; font-size: .8rem; }
+.ktwt { width: 100%; border-collapse: collapse; font-size: .8rem; } .ktwt th, .ktwt td { padding: 4px 6px; border-top: 1px solid #f0f0f5; text-align: center; } .ktwt td:first-child { text-align: left; font-weight: 800; } .ktwt td small { display: block; color: var(--soft); font-weight: 700; }
+.ktwt td.g { color: #1b7a3a; } .ktwt td.r { color: #d93a3a; } .ktwt td.y { color: #b35f00; }
+.ktbig { width: 100%; margin-top: 8px; text-align: left; } .ktbig small { display: block; font-size: .75rem; font-weight: 700; opacity: .95; }
+.ktbig.arm { --c: var(--red) !important; }
+.kttxt { width: 100%; height: 160px; margin-top: 8px; font: 12px/1.4 monospace; }
 </style>
 
 <div id="app"></div>
@@ -2591,11 +2638,13 @@ function pathScreen(tab){
       <div class="stats"><span class="chipc" title="Chuỗi ngày học">🔥 ${S.streak.last >= t - 1 ? S.streak.n : 0}</span><span class="chipc" title="Sao">⭐ ${S.stars}</span><button class="ib par ${needBackup() ? 'dot' : ''}" data-a="parents" aria-label="Góc bố mẹ">👨‍👩‍👦</button></div>
     </div>
     ${tab === 'u' ? `<div class="ubanner" id="ubn" style="--c:${cu.c};--d:${cu.d}" data-u="${cu.id}"><span><small id="ubk">${esc(cu.name.toUpperCase())}</small><b id="ubt">${esc(cu.sub)}</b></span><button class="ubg" data-a="guide" aria-label="Sổ tay Unit: từ và câu chính">${PIC_IC.guide}</button></div>` : ''}
+    ${tab === 'u' && ktPct() > 0 && ktPct() < 100 ? `<button class="ktstrip" data-a="ktgo2"><span>Kiểm tra vốn từ: ${ktDoneW()}/${KTN} từ<i><b style="width:${ktPct()}%"></b></i></span><em>LÀM TIẾP</em></button>` : ''}
     ${!(S.log[t] > 0) && Object.keys(S.w).length ? `<div class="sleepy"><span class="ch">${CHAR.cloud}</span><p><b>Mây Ngủ Gật</b> bay đến rồi! Học một bài là mây bay đi ngay.</p></div>` : ''}
     ` + `<div class="pathwrap">${body}</div>` + (TTS ? '' : '<p class="note">🔇 Trình xem này chưa đọc được tiếng Anh. Hãy mở bằng Chrome để bé nghe được phát âm.</p>') + `<button class="pfab" id="pfab" hidden aria-label="Về bài đang học">↓</button>` + navBar(tab === 'p' ? 1 : 0);
   navOn();
   on('kid', () => go(kidsScreen));
   on('parents', () => go(parents));
+  on('ktgo2', () => go(ktStart));
   on('guide', () => go(unitGuide, UBY(document.getElementById('ubn').dataset.u), back));
   $app.querySelectorAll('.pmochi').forEach(m => { m.style.cursor = 'pointer'; m.onclick = () => go(wardrobe); });
   on('cl', b => go(clLesson, clList().find(x => x.id === b.dataset.id)));
@@ -2710,8 +2759,8 @@ function phPathHtml(){
   });
   return `<div class="ppath">${out}</div>`;
 }
-const navBar = a => `<nav class="bnav">${[['home', '📚', 'Bài trên lớp'], ['ph', '🔤', 'Âm & vần'], ['play', '🎲', 'Chơi']].map(([k, ic, t], i) => `<button data-a="nav" data-v="${k}" aria-current="${i === a}"><span>${ic}</span>${t}</button>`).join('')}</nav>`;
-function navOn(){ on('nav', b => { const v = b.dataset.v; if (v === 'home') go(home); else if (v === 'ph') go(pathScreen, 'p'); else if (v === 'path') go(pathScreen); else go(playzone); }); }
+const navBar = a => { const kp = ktPct(); return `<nav class="bnav">${[['home', '📚', 'Bài trên lớp'], ['ph', '🔤', 'Âm & vần'], ['play', '🎲', 'Chơi'], ['kt', '📝', 'Kiểm tra']].map(([k, ic, t], i) => `<button data-a="nav" data-v="${k}" aria-current="${i === a}"><span>${ic}</span>${t}${k === 'kt' && kp > 0 ? `<i class="ktbdg">${kp >= 100 ? '✓' : kp + '%'}</i>` : ''}</button>`).join('')}</nav>`; };
+function navOn(){ on('nav', b => { const v = b.dataset.v; if (v === 'home') go(home); else if (v === 'ph') go(pathScreen, 'p'); else if (v === 'path') go(pathScreen); else if (v === 'kt') go(ktStart); else go(playzone); }); }
 
 /* ================= Mục tiêu mỗi ngày ================= */
 const goalTime = () => S.set.goalMode !== 'count';
@@ -5268,14 +5317,18 @@ function listenOnce(maxMs = 6000, withRec = !MOBILE){
       const out = audio => { stopStream(); err ? reject(err) : resolve({ alts, audio }); };
       if (mr && mr.state !== 'inactive') { mr.onstop = () => out(chunks.length ? new Blob(chunks, { type: mr.mimeType || 'audio/webm' }) : null); try { mr.stop(); } catch (e) { out(null); } }
       else out(null); };
-    try {
-      rec = new SRC(); rec.lang = S.set.accent === 'us' ? 'en-US' : 'en-GB'; rec.interimResults = false; rec.maxAlternatives = 5; rec.continuous = false;
-      try { if (window.SpeechRecognitionPhrase && listenOnce.hint) rec.phrases = [new SpeechRecognitionPhrase(listenOnce.hint, 5)]; } catch (e) {}
-      rec.onresult = e => { const r = e.results[0]; for (let i = 0; i < r.length; i++) alts.push({ t: r[i].transcript, c: r[i].confidence }); };
-      rec.onerror = e => finish(e.error === 'no-speech' ? (alts.length ? null : 'no-speech') : e.error || 'error');
-      rec.onend = () => finish(alts.length ? null : 'no-speech');
+    /* Chrome mới có "phrases" (gợi ý từ cần nghe); máy nào không hỗ trợ sẽ báo lỗi phrases-not-supported
+       → nhớ lại và bắt đầu nghe lại ngay, không gợi ý (trước đây lỗi này làm micro bị coi là hỏng) */
+    const startRec = () => {
+      const me = rec = new SRC(); rec.lang = S.set.accent === 'us' ? 'en-US' : 'en-GB'; rec.interimResults = false; rec.maxAlternatives = 5; rec.continuous = false;
+      try { if (window.SpeechRecognitionPhrase && listenOnce.hint && !listenOnce.noPhr) rec.phrases = [new SpeechRecognitionPhrase(listenOnce.hint, 5)]; } catch (e) {}
+      rec.onresult = e => { if (rec !== me) return; const r = e.results[0]; for (let i = 0; i < r.length; i++) alts.push({ t: r[i].transcript, c: r[i].confidence }); };
+      rec.onerror = e => { if (rec !== me) return; if (e.error === 'phrases-not-supported' && !listenOnce.noPhr) { listenOnce.noPhr = true; try { me.abort(); } catch (x) {} try { startRec(); } catch (x) { finish('not-allowed'); } return; }
+        finish(e.error === 'no-speech' ? (alts.length ? null : 'no-speech') : e.error || 'error'); };
+      rec.onend = () => { if (rec === me) finish(alts.length ? null : 'no-speech'); };
       rec.start();
-    } catch (e) { return reject('not-allowed'); }
+    };
+    try { startRec(); } catch (e) { return reject('not-allowed'); }
     // thu song song để bé nghe lại giọng mình (không bắt buộc)
     if (withRec && CAN_REC)
       navigator.mediaDevices.getUserMedia({ audio: true }).then(s => { if (done) { s.getTracks().forEach(t => t.stop()); return; } stream = s;
@@ -5308,23 +5361,42 @@ const MODEL_SHA = {"Xenova/whisper-tiny.en/config.json":"37a1073be00d19118c06557
 const MODEL_BASE = new URL('models/', location.href).href, MODEL_CACHE = 'mochi-models-v1';
 let mdlOnProg = null; const mdlFiles = {};
 async function sha256hex(buf){ const d = await crypto.subtle.digest('SHA-256', buf); return [...new Uint8Array(d)].map(b => b.toString(16).padStart(2, '0')).join(''); }
-async function readProg(r, rel){
-  const total = +r.headers.get('content-length') || 0; if (!r.body || !total) return r.arrayBuffer();
-  const rd = r.body.getReader(), out = new Uint8Array(total); let n = 0;
-  for (;;) { const { done, value } = await rd.read(); if (done) break; if (n + value.length > out.length) return null; out.set(value, n); n += value.length; mdlFiles[rel] = [n, total]; mdlOnProg && mdlOnProg(); }
-  return n === total ? out.buffer : out.slice(0, n).buffer;
+/* kích thước thật của từng tệp (để hiện % đúng cả khi máy chủ nén gzip) */
+const MODEL_SIZE = {"Xenova/whisper-tiny.en/tokenizer.json":2128494,"Xenova/whisper-tiny.en/tokenizer_config.json":835,"Xenova/whisper-tiny.en/config.json":2202,"Xenova/whisper-tiny.en/preprocessor_config.json":339,"Xenova/whisper-tiny.en/generation_config.json":1590,"Xenova/whisper-tiny.en/onnx/encoder_model_quantized.onnx":10124913,"Xenova/whisper-tiny.en/onnx/decoder_model_merged_quantized.onnx":30727382,"Xenova/whisper-base.en/tokenizer.json":2128494,"Xenova/whisper-base.en/tokenizer_config.json":835,"Xenova/whisper-base.en/config.json":2202,"Xenova/whisper-base.en/preprocessor_config.json":339,"Xenova/whisper-base.en/generation_config.json":1500,"Xenova/whisper-base.en/onnx/encoder_model_quantized.onnx":23200856,"Xenova/whisper-base.en/onnx/decoder_model_merged_quantized.onnx":53707027};
+let mdlLast = 0;   // lần cuối nhận thêm dữ liệu mô hình (để phát hiện mạng treo)
+const MDL_STALL = 25000;
+/* đọc tệp từng phần: gom các mẩu dữ liệu (không dựa vào content-length vì máy chủ có thể nén),
+   quá 25 giây không nhận thêm byte nào → huỷ, báo 'stall' */
+async function readProg(r, rel, ctl){
+  const total = MODEL_SIZE[rel] || +r.headers.get('content-length') || 0;
+  if (!r.body) return r.arrayBuffer();
+  const rd = r.body.getReader(), parts = []; let n = 0, tm = null;
+  const arm = () => { clearTimeout(tm); tm = setTimeout(() => { try { ctl && ctl.abort(); } catch (e) {} try { rd.cancel('stall'); } catch (e) {} }, MDL_STALL); };
+  try {
+    arm();
+    for (;;) { const { done, value } = await rd.read(); if (done) break; arm(); parts.push(value); n += value.length; mdlLast = Date.now();
+      mdlFiles[rel] = [Math.min(n, total || n), total || n]; mdlOnProg && mdlOnProg(); }
+  } catch (e) { throw new Error('stall: ' + rel); }
+  finally { clearTimeout(tm); }
+  if (total && n < total) throw new Error('stall: ' + rel);
+  const out = new Uint8Array(n); let o = 0; for (const p of parts) { out.set(p, o); o += p.length; }
+  return out.buffer;
 }
 async function verifiedFile(orig, url, rel, want){
   if (!(window.crypto && crypto.subtle)) throw new Error('no-crypto');
   let buf = null, cache = null;
   try { cache = await caches.open(MODEL_CACHE); const hit = await cache.match(url); if (hit) { buf = await hit.arrayBuffer(); if (await sha256hex(buf) !== want) { buf = null; await cache.delete(url); } } } catch (e) { buf = null; }
   if (!buf) {
-    const r = await orig(url, { cache: 'no-cache', credentials: 'omit' }); if (!r.ok) return new Response('', { status: r.status });
-    buf = await readProg(r, rel);
+    for (let k = 0; k < 2 && !buf; k++) {
+      const ctl = window.AbortController ? new AbortController() : null, t0 = setTimeout(() => { try { ctl && ctl.abort(); } catch (e) {} }, MDL_STALL);
+      let r; try { r = await orig(url, { cache: 'no-cache', credentials: 'omit', signal: ctl ? ctl.signal : undefined }); } catch (e) { clearTimeout(t0); if (k) throw new Error('stall: ' + rel); continue; }
+      clearTimeout(t0); if (!r.ok) return new Response('', { status: r.status });
+      try { buf = await readProg(r, rel, ctl); } catch (e) { if (k) throw e; }
+    }
     if (!buf || await sha256hex(buf) !== want) throw new Error('model-hash-mismatch: ' + rel);
     try { cache && await cache.put(url, new Response(buf.slice(0), { headers: { 'content-type': 'application/octet-stream' } })); } catch (e) {}
   }
-  mdlFiles[rel] = [buf.byteLength, buf.byteLength]; mdlOnProg && mdlOnProg();
+  mdlFiles[rel] = [buf.byteLength, buf.byteLength]; mdlLast = Date.now(); mdlOnProg && mdlOnProg();
   return new Response(buf, { status: 200, headers: { 'content-type': /\.json$/.test(rel) ? 'application/json' : 'application/octet-stream', 'content-length': String(buf.byteLength) } });
 }
 function guardFetch(){
@@ -5356,17 +5428,23 @@ const ASR_MODELS = { fast: 'Xenova/whisper-tiny.en', good: 'Xenova/whisper-base.
 const asrModel = () => ASR_MODELS[(S.set && S.set.asr) || 'good'] || ASR_MODELS.good;
 let asrP = null, asrFn = null, asrPipe = null, asrT = null, asrFail = false, asrPct = 0, asrOnProg = null;
 const useASR = () => MOBILE && CAN_REC && !asrFail;
+/* Nhật ký micro: ghi lại từng lần tải đôi tai và từng lần bé nói (để bố mẹ xuất ra, gửi Claude xem lỗi thật) */
+function micLog(o){ try { S.ml = S.ml || []; S.ml.push(Object.assign({ t: Date.now(), dv: MOBILE ? 'dt' : 'mt' }, o)); if (S.ml.length > 300) S.ml.splice(0, S.ml.length - 300); save(); } catch (e) {} }
+const withTimeout = (p, ms, tag) => Promise.race([p, new Promise((_, rej) => setTimeout(() => rej(new Error('timeout: ' + tag)), ms))]);
 function loadASR(){
   if (asrFn) return Promise.resolve(asrFn);
   if (window.__mockASR) return Promise.resolve(asrFn = window.__mockASR);
   if (!asrP) {
-    asrP = loadTF().then(async T => {
+    const t0 = Date.now(); mdlLast = t0; micLog({ ev: 'tai', m: asrModel() });
+    let wd = null; const stuck = new Promise((_, rej) => { wd = setInterval(() => { if (Date.now() - mdlLast > 45000) rej(new Error('stall: khởi động')); }, 2000); });
+    asrP = Promise.race([stuck, loadTF().then(async T => {
             const id = asrModel(), pipe = await T.pipeline('automatic-speech-recognition', id, { dtype: 'q8', device: 'wasm' });
       asrPct = 100; asrOnProg && asrOnProg(100);
       asrPipe = pipe; asrT = T;
       asrFn = async f32 => { const pad = new Float32Array(6400), x = new Float32Array(f32.length + 12800); x.set(pad, 0); x.set(f32, 6400); const o = await pipe(x); return String((o && o.text) || '').replace(/\[[^\]]*\]|\([^)]*\)/g, ' ').trim(); };
       return asrFn;
-    }).catch(e => { asrP = null; asrFail = true; throw e; });
+    })]).then(f => { clearInterval(wd); micLog({ ev: 'tai-xong', m: asrModel(), ms: Date.now() - t0 }); return f; })
+      .catch(e => { clearInterval(wd); asrP = null; asrFail = true; micLog({ ev: 'tai-loi', m: asrModel(), ms: Date.now() - t0, err: String(e && e.message || e).slice(0, 120) }); throw e; });
   }
   return asrP;
 }
@@ -5474,7 +5552,8 @@ async function wjudge(f32, target){
   if (fr.score >= 90 && r.score < fr.score) return { score: fr.score, heard: f.free, hit: fr.hit, f };
   return { score: r.score, heard: f.free, hit: target.split(/\s+/).map((w, k) => r.hit[k] !== false), f };
 }
-const useJudge = () => CAN_REC && S.set.judge !== false && !asrFail && !!(window.crypto && crypto.subtle);
+let judgeBad = 0;   // máy chấm lỗi/chậm quá 2 lần → phiên này dùng cách nghe khác
+const useJudge = () => CAN_REC && S.set.judge !== false && !asrFail && judgeBad < 2 && !!(window.crypto && crypto.subtle);
 /* máy tính: Chrome nghe chữ (c) + máy chấm phát âm (j) */
 function judgeMix(c, j){
   if (c.score >= 90 && j.score >= 45) return { score: Math.max(c.score, j.score), heard: c.heard, hit: c.hit };
@@ -5553,9 +5632,9 @@ function recordUtter(maxMs = 7000){
       mr.ondataavailable = e => e.data.size && chunks.push(e.data); mr.onstop = done; mr.start(100); recStop = end;
       try { const AC = window.AudioContext || window.webkitAudioContext; ac = new AC(); const an = ac.createAnalyser(); an.fftSize = 1024; ac.createMediaStreamSource(stream).connect(an); const buf = new Float32Array(an.fftSize);
         iv = setInterval(() => { an.getFloatTimeDomainData(buf); let r = 0; for (let i = 0; i < buf.length; i++) r += buf[i] * buf[i]; r = Math.sqrt(r / buf.length); const now = performance.now() - t0;
-          if (now < 300) { base += r; nb++; return; } const thr = Math.max(0.015, (base / Math.max(1, nb)) * 3);
+          if (now < 300) { base += r; nb++; return; } const thr = Math.max(0.012, Math.min(0.04, (base / Math.max(1, nb)) * 3));
           if (r > thr) { spoke = true; lastLoud = now; }
-          if ((spoke && now - lastLoud > 1000) || now > maxMs || (!spoke && now > 5000)) end(); }, 80);
+          if ((spoke && now - lastLoud > 1500) || now > maxMs || (!spoke && now > 5000)) end(); }, 80);
       } catch (e) { setTimeout(end, Math.min(maxMs, 4000)); }
     }).catch(e => reject(e && e.name === 'NotAllowedError' ? 'not-allowed' : 'audio-capture'));
   });
@@ -5563,7 +5642,7 @@ function recordUtter(maxMs = 7000){
 const MIC_ERR = { 'not-allowed': 'Micro chưa được cho phép. Bố mẹ mở Chrome: <b>⋮ → Cài đặt → Cài đặt trang web → Micrô</b>, cho phép trang này nhé.', 'service-not-allowed': 'Trình duyệt này chưa cho dùng nhận giọng nói.', 'audio-capture': 'Không tìm thấy micro trên máy.', 'network': 'Cần có mạng để Mochi chấm phát âm.' };
 function selfCheck(ctx, talkTxt, topHtml, answer, speakTxt, cb, ids){
   if (!micOn()) return selfCheckManual(ctx, talkTxt, topHtml, answer, speakTxt, cb, ids);
-  let tries = 0, best = null, audioUrl = null, busy = false;
+  let tries = 0, best = null, audioUrl = null, busy = false, eng = '', t0 = 0;
   $app.innerHTML = ctx.head(talkTxt) +
     `<div class="stage">${topHtml}<div id="ans" class="saidtxt"></div><div id="heard" class="heard"></div>
      <button class="mic" data-a="mic" id="micb"><span class="mi">🎤</span><span class="ml">Bấm rồi nói</span></button><div class="asrst" id="asrst" hidden></div>
@@ -5574,6 +5653,7 @@ function selfCheck(ctx, talkTxt, topHtml, answer, speakTxt, cb, ids){
   const micb = document.getElementById('micb');
   const showResult = r => {
     tries++; if (!best || r.score > best.score) best = r;
+    micLog({ ev: 'noi', a: answer, eng, ms: t0 ? Date.now() - t0 : 0, sc: r.score, h: String(r.heard || '').slice(0, 80) });
     const tw = answer.split(/\s+/), hitIdx = r.hit;
     document.getElementById('ans').innerHTML = tw.length > 1 ? tw.map((w, k) => `<span class="${hitIdx[k] ? 'wok' : 'wno'}">${esc(w)}</span>`).join(' ') : esc(answer);
     const st = r.score >= 90 ? 3 : r.score >= 75 ? 2 : r.score >= PASS ? 1 : 0;
@@ -5586,8 +5666,8 @@ function selfCheck(ctx, talkTxt, topHtml, answer, speakTxt, cb, ids){
     else { Sfx.boing(); mochi(`Nghe Mochi đọc rồi <b>nói lại</b> nhé! (còn ${3 - tries} lượt)`, 'oops'); speak(speakTxt, { rate: .75 }); micb.querySelector('.ml').textContent = 'Nói lại'; }
   };
   const asrst = document.getElementById('asrst');
-  const showLoad = pct => { if (!document.body.contains(asrst)) return; asrst.hidden = pct >= 100; asrst.innerHTML = `⏳ Mochi đang chuẩn bị đôi tai (chỉ lần đầu, cần mạng)… <b>${pct}%</b><i style="width:${pct}%"></i>`; };
-  const jdFirst = () => MOBILE && useJudge();   // điện thoại: máy chấm mới là chính; máy tính: Chrome nghe + máy chấm kiểm tra lại
+  const showLoad = pct => { if (!document.body.contains(asrst)) return; asrst.hidden = pct >= 100; asrst.innerHTML = `⏳ Mochi đang tải đôi tai mới (chỉ lần đầu, cần mạng)… <b>${pct}%</b> · bé vẫn bấm 🎤 nói được ngay<i style="width:${pct}%"></i>`; };
+  const jdFirst = () => MOBILE && useJudge() && !!asrFn;   // đôi tai mới chưa tải xong → không bắt bé chờ, dùng tạm cách nghe của Chrome   // điện thoại: máy chấm mới là chính; máy tính: Chrome nghe + máy chấm kiểm tra lại
   if ((useJudge() || useASR()) && !asrFn && !azureOn()) { asrOnProg = showLoad; showLoad(asrPct); loadASR().then(() => { asrst.hidden = true; }).catch(() => { asrst.hidden = true; const b = $app.querySelector('[data-a="rec"]'); if (b && CAN_REC) b.hidden = false; }); }
   const asrTurn = async () => {
     busy = true; stopSpeak(); micb.classList.add('on'); micb.querySelector('.ml').textContent = 'Mochi đang nghe… nói xong bấm dừng'; Sfx.tap();
@@ -5595,15 +5675,15 @@ function selfCheck(ctx, talkTxt, topHtml, answer, speakTxt, cb, ids){
     try { rec = await recordUtter(answer.split(' ').length > 3 ? 9000 : 6000); }
     catch (err) { micb.classList.remove('on'); busy = false; micb.querySelector('.ml').textContent = 'Bấm rồi nói'; micState = 'blocked'; mochi((MIC_ERR[err] || 'Máy này chưa thu âm được.') + ` <small>(mã: ${esc(String(err))})</small>`, 'oops'); later(() => selfCheckManual(ctx, talkTxt, topHtml, answer, speakTxt, cb, ids), 1800); return; }
     micb.classList.remove('on');
-    if (!rec.blob || !rec.spoke) { busy = false; micb.querySelector('.ml').textContent = 'Bấm rồi nói'; mochi('Mochi chưa nghe thấy gì. Bé nói <b>to và rõ</b> hơn nhé!', 'oops'); return; }
+    if (!rec.blob || !rec.spoke) { busy = false; micLog({ ev: 'im-lang', a: answer }); micb.querySelector('.ml').textContent = 'Bấm rồi nói'; mochi('Mochi chưa nghe thấy gì. Bé nói <b>to và rõ</b> hơn nhé!', 'oops'); return; }
     if (audioUrl) URL.revokeObjectURL(audioUrl); audioUrl = URL.createObjectURL(rec.blob); $app.querySelector('[data-a="mine"]').hidden = false;
-    micb.querySelector('.ml').textContent = 'Mochi đang nghe lại…'; micb.disabled = true;
-    try { const fn = await loadASR(); const text = await fn(await blobTo16k(rec.blob)); micb.disabled = false; busy = false;
+    micb.querySelector('.ml').textContent = 'Mochi đang nghe lại…'; micb.disabled = true; eng = 'asr'; t0 = Date.now();
+    try { const fn = await loadASR(); const text = await withTimeout(fn(await blobTo16k(rec.blob)), 20000, 'nghe'); micb.disabled = false; busy = false;
       if (!document.body.contains(micb)) return;
       let r = scoreSay(answer, [{ t: text }]);
       if (r.score < 90) { micb.querySelector('.ml').textContent = 'Mochi nghe kỹ lại…'; micb.disabled = true; busy = true; const v = await asrVerify(await blobTo16k(rec.blob), answer, text); micb.disabled = false; busy = false; if (v && v.score > r.score) r = { score: v.score, heard: text + ' · nghe kỹ lại: khớp câu mẫu', hit: answer.split(/\s+/).map(() => v.score >= PASS) }; }
       if (!document.body.contains(micb)) return; showResult(r); }
-    catch (e) { micb.disabled = false; busy = false; asrFail = true; document.getElementById('after').hidden = false; micb.querySelector('.ml').textContent = 'Bấm rồi nói';
+    catch (e) { micb.disabled = false; busy = false; asrFail = true; micLog({ ev: 'loi', a: answer, eng, ms: Date.now() - t0, err: String(e && e.message || e).slice(0, 120) }); document.getElementById('after').hidden = false; micb.querySelector('.ml').textContent = 'Bấm rồi nói';
       mochi('Mochi chưa tải được đôi tai (cần mạng). Bé bấm 🔁 nghe lại giọng mình, rồi bấm 🎤 để Mochi chấm theo cách khác nhé!', 'oops'); }
   };
   const judgeTurn = async () => {
@@ -5612,14 +5692,16 @@ function selfCheck(ctx, talkTxt, topHtml, answer, speakTxt, cb, ids){
     try { rec = await recordUtter(answer.split(' ').length > 3 ? 9000 : 6000); }
     catch (err) { micb.classList.remove('on'); busy = false; micb.querySelector('.ml').textContent = 'Bấm rồi nói'; micState = 'blocked'; mochi((MIC_ERR[err] || 'Máy này chưa thu âm được.') + ` <small>(mã: ${esc(String(err))})</small>`, 'oops'); later(() => selfCheckManual(ctx, talkTxt, topHtml, answer, speakTxt, cb, ids), 1800); return; }
     micb.classList.remove('on');
-    if (!rec.blob || !rec.spoke) { busy = false; micb.querySelector('.ml').textContent = 'Bấm rồi nói'; mochi('Mochi chưa nghe thấy gì. Bé nói <b>to và rõ</b> hơn nhé!', 'oops'); return; }
+    if (!rec.blob || !rec.spoke) { busy = false; micLog({ ev: 'im-lang', a: answer }); micb.querySelector('.ml').textContent = 'Bấm rồi nói'; mochi('Mochi chưa nghe thấy gì. Bé nói <b>to và rõ</b> hơn nhé!', 'oops'); return; }
     if (audioUrl) URL.revokeObjectURL(audioUrl); audioUrl = URL.createObjectURL(rec.blob); $app.querySelector('[data-a="mine"]').hidden = false;
-    micb.querySelector('.ml').textContent = 'Mochi đang chấm…'; micb.disabled = true;
+    micb.querySelector('.ml').textContent = 'Mochi đang chấm…'; micb.disabled = true; eng = 'cham'; t0 = Date.now();
     if (!asrFn) { asrOnProg = showLoad; showLoad(asrPct); }
-    try { const r = await wjudge(await blobTo16k(rec.blob), answer); micb.disabled = false; busy = false; if (asrst) asrst.hidden = true;
+    try { const r = await withTimeout(wjudge(await blobTo16k(rec.blob), answer), 20000, 'cham'); micb.disabled = false; busy = false; if (asrst) asrst.hidden = true;
       if (!document.body.contains(micb)) return; showResult(r); }
     catch (e) { micb.disabled = false; busy = false; if (asrst) asrst.hidden = true; micb.querySelector('.ml').textContent = 'Bấm rồi nói'; console.warn('judge', e);
-      mochi('Máy chấm mới chưa tải được (cần mạng). Bé bấm 🎤 nói lại nhé – Mochi sẽ nghe theo cách cũ.', 'oops'); }
+      judgeBad = 2;   // thật sự đổi sang cách nghe khác cho lần bấm sau (trước đây vẫn gọi lại máy chấm đang lỗi)
+      micLog({ ev: 'loi', a: answer, eng, ms: Date.now() - t0, err: String(e && e.message || e).slice(0, 120) });
+      mochi(/timeout/.test(String(e && e.message)) ? 'Máy chấm chạy chậm quá. Bé bấm 🎤 nói lại nhé – Mochi đổi sang cách nghe nhanh hơn.' : 'Máy chấm mới chưa tải được (cần mạng). Bé bấm 🎤 nói lại nhé – Mochi sẽ nghe theo cách cũ.', 'oops'); }
   };
   const azTurn = async () => {
     busy = true; stopSpeak(); micb.classList.add('on'); micb.querySelector('.ml').textContent = 'Mochi đang nghe… nói xong bấm dừng'; Sfx.tap();
@@ -5627,22 +5709,22 @@ function selfCheck(ctx, talkTxt, topHtml, answer, speakTxt, cb, ids){
     try { rec = await recordUtter(answer.split(' ').length > 3 ? 9000 : 6000); }
     catch (err) { micb.classList.remove('on'); busy = false; micb.querySelector('.ml').textContent = 'Bấm rồi nói'; micState = 'blocked'; mochi((MIC_ERR[err] || 'Máy này chưa thu âm được.') + ` <small>(mã: ${esc(String(err))})</small>`, 'oops'); return; }
     micb.classList.remove('on');
-    if (!rec.blob || !rec.spoke) { busy = false; micb.querySelector('.ml').textContent = 'Bấm rồi nói'; mochi('Mochi chưa nghe thấy gì. Bé nói <b>to và rõ</b> hơn nhé!', 'oops'); return; }
+    if (!rec.blob || !rec.spoke) { busy = false; micLog({ ev: 'im-lang', a: answer }); micb.querySelector('.ml').textContent = 'Bấm rồi nói'; mochi('Mochi chưa nghe thấy gì. Bé nói <b>to và rõ</b> hơn nhé!', 'oops'); return; }
     if (audioUrl) URL.revokeObjectURL(audioUrl); audioUrl = URL.createObjectURL(rec.blob); $app.querySelector('[data-a="mine"]').hidden = false;
-    micb.querySelector('.ml').textContent = 'Mochi đang chấm…'; micb.disabled = true;
+    micb.querySelector('.ml').textContent = 'Mochi đang chấm…'; micb.disabled = true; eng = 'azure'; t0 = Date.now();
     try { const r = await azureAssess(await blobTo16k(rec.blob), answer); azFail = 0; micb.disabled = false; busy = false; if (!document.body.contains(micb)) return;
       if (r.nomatch) { micb.querySelector('.ml').textContent = 'Bấm rồi nói'; mochi('Mochi chưa nghe rõ. Bé nói <b>to và rõ</b> hơn nhé!', 'oops'); return; }
       showResult(r); }
     catch (e) { azFail++; micb.disabled = false; busy = false; micb.querySelector('.ml').textContent = 'Bấm rồi nói'; console.warn('azure', e);
       mochi('Đôi tai Azure đang lỗi kết nối, bé bấm 🎤 nói lại nhé – Mochi sẽ dùng đôi tai trên máy.', 'oops'); azFail = 2; }
   };
-  on('mic', async () => { if (busy) { if (recStop) recStop(); return; } if (azureOn()) return azTurn(); if (jdFirst()) return judgeTurn(); if (useASR()) return asrTurn(); busy = true; stopSpeak(); micb.classList.add('on'); micb.querySelector('.ml').textContent = 'Mochi đang nghe…'; Sfx.tap();
+  on('mic', async () => { if (busy) { if (recStop) recStop(); return; } if (azureOn()) return azTurn(); if (jdFirst()) return judgeTurn(); if (useASR() && asrFn) return asrTurn(); busy = true; stopSpeak(); micb.classList.add('on'); micb.querySelector('.ml').textContent = 'Mochi đang nghe…'; Sfx.tap(); eng = 'chrome'; t0 = Date.now();
     listenOnce.hint = answer; try { const r = await listenOnce(answer.split(' ').length > 3 ? 8000 : 5000); micb.classList.remove('on'); busy = false;
       if (r.audio) { if (audioUrl) URL.revokeObjectURL(audioUrl); audioUrl = URL.createObjectURL(r.audio); $app.querySelector('[data-a="mine"]').hidden = false; }
       let res = scoreSay(answer, r.alts);
       if (r.audio && useJudge()) {   // máy chấm mới nghe lại bản ghi để chấm phát âm từng từ
         busy = true; micb.disabled = true; micb.querySelector('.ml').textContent = 'Mochi đang chấm…'; if (!asrFn) { asrOnProg = showLoad; showLoad(asrPct); }
-        try { const j = await wjudge(await blobTo16k(r.audio), answer); res = judgeMix(res, j); res.judged = true; } catch (e) {}
+        try { const j = await withTimeout(wjudge(await blobTo16k(r.audio), answer), 20000, 'cham'); res = judgeMix(res, j); res.judged = true; eng = 'chrome+cham'; } catch (e) { judgeBad++; micLog({ ev: 'loi', a: answer, eng: 'cham', err: String(e && e.message || e).slice(0, 120) }); }
         busy = false; micb.disabled = false; if (asrst) asrst.hidden = true; }
       if (!res.judged && res.score < PASS && r.audio && S.set.ears2 !== false && !asrFail) {   // Chrome nghe chưa ra → nhờ Whisper nghe kỹ lại bản ghi
         busy = true; micb.disabled = true; micb.querySelector('.ml').textContent = 'Mochi nghe kỹ lại…'; if (!asrFn) { asrOnProg = showLoad; showLoad(asrPct); }
@@ -5652,6 +5734,7 @@ function selfCheck(ctx, talkTxt, topHtml, answer, speakTxt, cb, ids){
         busy = false; micb.disabled = false; if (asrst) asrst.hidden = true; }
       if (!document.body.contains(micb)) return; showResult(res); }
     catch (err) { micb.classList.remove('on'); busy = false;
+      micLog({ ev: 'loi', a: answer, eng, ms: Date.now() - t0, err: String(err).slice(0, 60) });
       if (err === 'no-speech' || err === 'aborted') { micb.querySelector('.ml').textContent = 'Bấm rồi nói'; mochi('Mochi chưa nghe thấy gì. Bé nói <b>to và rõ</b> hơn nhé!', 'oops'); return; }
       micState = 'blocked'; mochi((MIC_ERR[err] || 'Micro chưa dùng được ở đây.') + ` Giờ mình tự chấm nhé! <small>(mã: ${esc(String(err))})</small>`, 'oops');
       later(() => selfCheckManual(ctx, talkTxt, topHtml, answer, speakTxt, cb, ids), 1600); } });
@@ -5664,7 +5747,7 @@ function selfCheck(ctx, talkTxt, topHtml, answer, speakTxt, cb, ids){
       if (blob) { if (audioUrl) URL.revokeObjectURL(audioUrl); audioUrl = URL.createObjectURL(blob); $app.querySelector('[data-a="mine"]').hidden = false; later(playMine, 200); mochi('Nghe giọng mình rồi so với Mochi đọc nhé! 👂'); } }
     catch (err) { b.classList.remove('recon'); b.textContent = '🎙️ Thu giọng con'; mochi(MIC_ERR[err] || 'Máy này chưa thu âm được.', 'oops'); } });
   on('nx', () => cb(!!best && best.score >= PASS, ids));
-  on('okp', b => { best = Object.assign(best || { heard: '', hit: [] }, { score: Math.max(PASS, best ? best.score : 0) }); b.hidden = true; Sfx.good(); mochi('Cảm ơn bố mẹ! Mochi sẽ nghe kỹ hơn nhé 🐰', 'happy'); micb.hidden = true; $app.querySelector('[data-a="nx"]').hidden = false; S.asrMiss = (S.asrMiss || 0) + 1; save(); });
+  on('okp', b => { best = Object.assign(best || { heard: '', hit: [] }, { score: Math.max(PASS, best ? best.score : 0) }); b.hidden = true; Sfx.good(); mochi('Cảm ơn bố mẹ! Mochi sẽ nghe kỹ hơn nhé 🐰', 'happy'); micb.hidden = true; $app.querySelector('[data-a="nx"]').hidden = false; S.asrMiss = (S.asrMiss || 0) + 1; micLog({ ev: 'bo-me-sua', a: answer, sc: best.score }); save(); });
   on('manual', () => selfCheckManual(ctx, talkTxt, topHtml, answer, speakTxt, cb, ids));
 }
 function stopSpeak(){ try { TTS && speechSynthesis.cancel(); } catch (e) {} }
@@ -5738,6 +5821,321 @@ function reportPanel(){
 }
 function backupCode(){ const j = JSON.stringify(S); const bytes = new TextEncoder().encode(j); let bin = ''; bytes.forEach(b => bin += String.fromCharCode(b)); return 'BOE1:' + btoa(bin); }
 function readBackup(code){ try { const m = String(code).trim().replace(/\s+/g, '').match(/^BOE1:([A-Za-z0-9+/=]+)$/); if (!m) return null; const bin = atob(m[1]); const d = JSON.parse(new TextDecoder().decode(Uint8Array.from(bin, c => c.charCodeAt(0)))); return d && typeof d === 'object' && d.w && d.set ? d : null; } catch (e) { return null; } }
+/* ================= Kiểm tra đầu vào vốn từ (447 từ + 50 mẫu câu) =================
+   Mỗi từ hỏi 1 lượt: Nói trước (máy chấm + bố mẹ xác nhận) → nói chưa được thì Nghe chọn hình →
+   biết (nói hoặc nghe được) thì Viết tự gõ (không gợi ý) rồi Đọc chọn hình. Không báo đúng/sai, không sao.
+   Lưu từng bước vào S.kt; thoát giữa chừng không mất. Bố mẹ xem kết quả, xuất Excel, áp vào lộ trình. */
+const KT = {"G":["Màu sắc & hình khối","Số đếm","Trường lớp","Gia đình & mọi người","Cơ thể & cảm xúc","Con vật","Đồ ăn & đồ uống","Quần áo","Nhà cửa & đồ vật","Đồ chơi, thể thao & âm nhạc","Hành động","Thời gian & thời tiết","Nơi chốn & phương tiện","Tính từ & vị trí"],"W":[["black","màu đen",0,"colours:black",1,"SL"],["blue","màu xanh dương",0,"colours:blue",1,"SL"],["brown","màu nâu",0,"colours:brown",1,"SL"],["green","màu xanh lá",0,"colours:green",1,"SL"],["grey/gray","màu xám",0,"colours:grey",1,"SL"],["orange","màu cam",0,"colours:orange",1,"SL"],["pink","màu hồng",0,"colours:pink",1,"SL"],["purple","màu tím",0,"colours:purple",1,"SL"],["red","màu đỏ",0,"colours:red",1,"SL"],["white","màu trắng",0,"colours:white",1,"SL"],["yellow","màu vàng",0,"colours:yellow",1,"SL"],["circle","hình tròn",0,"colours:circle",1,"L"],["triangle","hình tam giác",0,"colours:triangle",1,"L"],["rectangle","hình chữ nhật",0,"colours:rectangle",1,"L"],["square","hình vuông",0,"colours:square",1,"L"],["oval","hình bầu dục",0,"colours:oval",1,"L"],["colour","màu sắc; tô màu",0,"",0,"S"],["one","số 1",1,"numbers:one",1,"SL"],["two","số 2",1,"numbers:two",1,"SL"],["three","số 3",1,"numbers:three",1,"SL"],["four","số 4",1,"numbers:four",1,"SL"],["five","số 5",1,"numbers:five",1,"SL"],["six","số 6",1,"numbers:six",1,"SL"],["seven","số 7",1,"numbers:seven",1,"SL"],["eight","số 8",1,"numbers:eight",1,"SL"],["nine","số 9",1,"numbers:nine",1,"SL"],["ten","số 10",1,"numbers:ten",1,"SL"],["eleven","số 11",1,"numbers:eleven",1,"S"],["twelve","số 12",1,"numbers:twelve",1,"S"],["thirteen","số 13",1,"numbers:thirteen",1,"S"],["fourteen","số 14",1,"numbers:fourteen",1,"S"],["fifteen","số 15",1,"numbers:fifteen",1,"S"],["sixteen","số 16",1,"numbers:sixteen",1,"S"],["seventeen","số 17",1,"numbers:seventeen",1,"S"],["eighteen","số 18",1,"numbers:eighteen",1,"S"],["nineteen","số 19",1,"numbers:nineteen",1,"S"],["twenty","số 20",1,"numbers:twenty",1,"S"],["add","cộng, thêm vào",1,"",0,"S"],["double","đôi, gấp đôi",1,"",0,"S"],["number","con số",1,"",0,"S"],["bag","cặp sách",2,"school:bag",1,"SL"],["board","cái bảng",2,"school:board",1,"SL"],["book","quyển sách",2,"school:book",1,"SL"],["chair","cái ghế",2,"school:chair",1,"SL"],["classroom","lớp học",2,"school:classroom",1,"S"],["computer","máy tính",2,"school:computer",1,"S"],["crayon","bút sáp màu",2,"school:crayon",1,"S"],["cupboard","cái tủ",2,"school:cupboard",1,"SL"],["desk","bàn học",2,"school:desk",1,"SL"],["door","cửa ra vào",2,"school:door",1,"SL"],["lesson","tiết học",2,"school:lesson",1,"S"],["paint","màu vẽ",2,"school:paint",1,"S"],["paper","giấy",2,"school:paper",1,"S"],["pen","bút mực",2,"school:pen",1,"SL"],["pencil","bút chì",2,"school:pencil",1,"SL"],["poster","tranh áp phích",2,"school:poster",1,"SL"],["rubber/eraser","cục tẩy",2,"school:rubber",1,"SL"],["ruler","thước kẻ",2,"school:ruler",1,"SL"],["school","trường học",2,"school:school",1,"S"],["teacher","giáo viên",2,"school:teacher",1,"S"],["window","cửa sổ",2,"school:window",1,"SL"],["stand up","đứng lên",2,"u:stand up",1,"L"],["sit down","ngồi xuống",2,"u:sit down",1,"L"],["open your book","mở sách ra",2,"u:open your book",1,"L"],["raise your hand","giơ tay",2,"u:raise your hand",1,"L"],["be quiet","giữ trật tự",2,"u:be quiet",1,"L"],["bin","thùng rác",2,"school:bin",1,"L"],["pencil sharpener","gọt bút chì",2,"u:pencil sharpener",1,"L"],["pencil case","hộp bút",2,"school:pencil case",1,"L"],["alphabet","bảng chữ cái",2,"",0,"S"],["answer","câu trả lời",2,"",0,"S"],["class","lớp (cả lớp)",2,"",0,"S"],["classmate","bạn cùng lớp",2,"",0,"S"],["complete","hoàn thành",2,"",0,"S"],["correct","đúng (từ 1)",2,"",0,"S"],["cross","dấu gạch chéo",2,"",0,"S"],["English","tiếng Anh",2,"",0,"S"],["example","ví dụ",2,"",0,"S"],["keyboard","bàn phím máy tính",2,"",0,"S"],["learn","học",2,"",0,"S"],["letter","chữ cái",2,"",0,"S"],["line","dòng; đường kẻ",2,"",0,"S"],["mouse","chuột máy tính",2,"",0,"S"],["page","trang (sách)",2,"",0,"S"],["painting","bức tranh vẽ",2,"",0,"S"],["part","phần",2,"",0,"S"],["question","câu hỏi",2,"",0,"S"],["right","đúng (từ 2)",2,"",0,"S"],["sentence","câu (câu văn)",2,"",0,"S"],["spell","đánh vần",2,"",0,"S"],["story","câu chuyện",2,"",0,"S"],["tablet","máy tính bảng",2,"",0,"S"],["tick","dấu tích",2,"",0,"S"],["understand","hiểu",2,"",0,"S"],["word","từ (từ vựng)",2,"",0,"S"],["baby","em bé",3,"family:baby",1,"SL"],["boy","cậu bé",3,"family:boy",1,"S"],["brother","anh/em trai",3,"family:brother",1,"SL"],["child","đứa trẻ",3,"family:child",1,"S"],["cousin","anh chị em họ",3,"family:cousin",1,"SL"],["dad","bố",3,"family:dad",1,"SL"],["family","gia đình",3,"family:family",1,"SL"],["father","bố",3,"family:father",1,"SL"],["friend","bạn",3,"family:friend",1,"S"],["funny","hài hước",3,"describe:funny",1,"S"],["girl","cô bé",3,"family:girl",1,"S"],["grandma","bà",3,"family:grandma",1,"SL"],["grandpa","ông",3,"family:grandpa",1,"SL"],["man","người đàn ông",3,"family:man",1,"S"],["mother","mẹ",3,"family:mother",1,"SL"],["mum","mẹ",3,"family:mum",1,"SL"],["people","mọi người",3,"family:people",1,"S"],["sister","chị/em gái",3,"family:sister",1,"SL"],["woman","người phụ nữ",3,"family:woman",1,"S"],["twin","anh chị em sinh đôi",3,"family:twin",1,"L"],["uncle","chú, bác, cậu",3,"family:uncle",1,"L"],["auntie","cô, dì",3,"u:auntie",1,"L"],["parents","bố mẹ",3,"family:parents",1,"L"],["pretty","xinh đẹp",3,"u:pretty",1,"L"],["handsome","đẹp trai",3,"u:handsome",1,"L"],["grandfather","ông (từ dài)",3,"",0,"S"],["grandmother","bà (từ dài)",3,"",0,"S"],["kid","đứa trẻ (từ ngắn)",3,"",0,"S"],["name","tên",3,"",0,"S"],["nice","đẹp, dễ thương, ngon",3,"",0,"S"],["angry","tức giận",4,"feelings:angry",1,"SL"],["arm","cánh tay",4,"body:arm",1,"S"],["ear","tai",4,"body:ear",1,"S"],["eye","mắt",4,"body:eye",1,"S"],["face","khuôn mặt",4,"body:face",1,"S"],["foot","bàn chân",4,"body:foot",1,"S"],["hair","tóc",4,"body:hair",1,"S"],["hand","bàn tay",4,"body:hand",1,"S"],["happy","vui",4,"feelings:happy",1,"SL"],["head","cái đầu",4,"body:head",1,"S"],["leg","chân",4,"body:leg",1,"S"],["mouth","miệng",4,"body:mouth",1,"S"],["nose","mũi",4,"body:nose",1,"S"],["sad","buồn",4,"feelings:sad",1,"SL"],["silly","ngộ nghĩnh, nghịch",4,"feelings:silly",1,"S"],["hungry","đói",4,"feelings:hungry",1,"L"],["thirsty","khát",4,"feelings:thirsty",1,"L"],["tired","mệt",4,"feelings:tired",1,"L"],["scared","sợ hãi",4,"feelings:scared",1,"L"],["body","cơ thể",4,"",0,"S"],["cool","ngầu, tuyệt",4,"",0,"S"],["enjoy","thích thú, tận hưởng",4,"",0,"S"],["fantastic","tuyệt vời",4,"",0,"S"],["favourite","yêu thích nhất",4,"",0,"S"],["fun","vui, niềm vui",4,"",0,"S"],["love","yêu",4,"",0,"S"],["scary","đáng sợ",4,"",0,"S"],["bear","con gấu",5,"wild:bear",1,"S"],["bee","con ong",5,"sea:bee",1,"S"],["bird","con chim",5,"pets:bird",1,"SL"],["cat","con mèo",5,"pets:cat",1,"SL"],["chicken","con gà",5,"pets:chicken",1,"SL"],["cow","con bò",5,"pets:cow",1,"SL"],["crocodile","cá sấu",5,"wild:crocodile",1,"S"],["dog","con chó",5,"pets:dog",1,"SL"],["donkey","con lừa",5,"pets:donkey",1,"SL"],["elephant","con voi",5,"wild:elephant",1,"S"],["fish","con cá",5,"pets:fish",1,"SL"],["frog","con ếch",5,"pets:frog",1,"S"],["giraffe","hươu cao cổ",5,"wild:giraffe",1,"S"],["goat","con dê",5,"pets:goat",1,"SL"],["hippo","hà mã",5,"wild:hippo",1,"S"],["horse","con ngựa",5,"pets:horse",1,"S"],["jellyfish","con sứa",5,"sea:jellyfish",1,"S"],["lizard","thằn lằn",5,"animals2:lizard",1,"S"],["monkey","con khỉ",5,"wild:monkey",1,"S"],["mouse","con chuột",5,"pets:mouse",1,"SL"],["pet","thú cưng",5,"u:pet",1,"SL"],["polar bear","gấu Bắc Cực",5,"wild:polar bear",1,"S"],["sheep","con cừu",5,"pets:sheep",1,"SL"],["shell","vỏ sò",5,"sea:shell",1,"S"],["snake","con rắn",5,"wild:snake",1,"SL"],["spider","con nhện",5,"sea:spider",1,"SL"],["tiger","con hổ",5,"wild:tiger",1,"S"],["zebra","ngựa vằn",5,"wild:zebra",1,"S"],["lion","sư tử",5,"wild:lion",1,"L"],["duck","con vịt",5,"pets:duck",1,"SL"],["deer","con hươu",5,"wild:deer",1,"L"],["hamster","chuột hamster",5,"pets:hamster",1,"L"],["tortoise","con rùa cạn",5,"u:tortoise",1,"L"],["rabbit","con thỏ",5,"pets:rabbit",1,"L"],["animal","con vật",5,"",0,"S"],["tail","cái đuôi",5,"",0,"S"],["apple","quả táo",6,"fruit:apple",1,"S"],["banana","quả chuối",6,"fruit:banana",1,"S"],["beans","đậu",6,"veg:beans",1,"S"],["bread","bánh mì",6,"food:bread",1,"S"],["breakfast","bữa sáng",6,"drinks:breakfast",1,"S"],["burger","bánh hamburger",6,"food:burger",1,"S"],["cake","bánh ngọt",6,"food:cake",1,"S"],["candy/sweets","kẹo",6,"food2:candy",1,"S"],["carrot","cà rốt",6,"veg:carrot",1,"S"],["chips/fries","khoai tây chiên",6,"food:chips",1,"S"],["chocolate","sô-cô-la",6,"food:chocolate",1,"S"],["coconut","quả dừa",6,"fruit:coconut",1,"S"],["dinner","bữa tối",6,"drinks:dinner",1,"S"],["egg","quả trứng",6,"food:egg",1,"S"],["grapes","quả nho",6,"fruit:grapes",1,"S"],["ice cream","kem",6,"food:ice cream",1,"S"],["juice","nước hoa quả",6,"drinks:juice",1,"S"],["kiwi","quả kiwi",6,"fruit:kiwi",1,"S"],["lemon","quả chanh",6,"fruit:lemon",1,"S"],["lunch","bữa trưa",6,"drinks:lunch",1,"S"],["mango","quả xoài",6,"fruit:mango",1,"S"],["meat","thịt",6,"food:meat",1,"S"],["milk","sữa",6,"drinks:milk",1,"S"],["onion","hành tây",6,"veg:onion",1,"S"],["peas","đậu Hà Lan",6,"veg:peas",1,"S"],["pear","quả lê",6,"fruit:pear",1,"S"],["pineapple","quả dứa",6,"fruit:pineapple",1,"S"],["potato","khoai tây",6,"veg:potato",1,"S"],["rice","cơm, gạo",6,"food:rice",1,"S"],["sausage","xúc xích",6,"food:sausage",1,"S"],["tomato","cà chua",6,"veg:tomato",1,"S"],["water","nước",6,"drinks:water",1,"S"],["watermelon","dưa hấu",6,"fruit:watermelon",1,"S"],["orange","quả cam",6,"fruit:orange",1,"S"],["food","đồ ăn",6,"",0,"S"],["fruit","hoa quả",6,"",0,"S"],["lemonade","nước chanh",6,"",0,"S"],["lime","quả chanh xanh",6,"",0,"S"],["meatballs","thịt viên",6,"",0,"S"],["pie","bánh nướng có nhân",6,"",0,"S"],["supper","bữa ăn nhẹ tối",6,"",0,"S"],["boots","ủng, bốt",7,"clothes:boots",1,"S"],["dress","váy liền",7,"clothes:dress",1,"S"],["glasses","kính",7,"clothes:glasses",1,"S"],["handbag","túi xách",7,"clothes:handbag",1,"S"],["hat","mũ",7,"clothes:hat",1,"S"],["jacket","áo khoác",7,"clothes:jacket",1,"S"],["jeans","quần bò",7,"clothes:jeans",1,"S"],["shoes","giày",7,"clothes:shoes",1,"S"],["shorts","quần soóc",7,"clothes:shorts",1,"S"],["skirt","chân váy",7,"clothes:skirt",1,"S"],["socks","tất",7,"clothes:socks",1,"S"],["trousers","quần dài",7,"clothes:trousers",1,"S"],["T-shirt","áo phông",7,"clothes:T-shirt",1,"S"],["watch","đồng hồ đeo tay",7,"clothes:watch",1,"S"],["baseball cap","mũ lưỡi trai",7,"",0,"S"],["clothes","quần áo",7,"",0,"S"],["shirt","áo sơ mi",7,"",0,"S"],["wear","mặc, đeo",7,"",0,"S"],["bathroom","phòng tắm",8,"home:bathroom",1,"S"],["bed","cái giường",8,"home:bed",1,"S"],["bedroom","phòng ngủ",8,"home:bedroom",1,"S"],["box","cái hộp",8,"things:box",1,"S"],["camera","máy ảnh",8,"things:camera",1,"S"],["clock","đồng hồ treo tường",8,"home:clock",1,"S"],["floor","sàn nhà",8,"home:floor",1,"S"],["garden","khu vườn",8,"home:garden",1,"S"],["house","ngôi nhà",8,"home:house",1,"S"],["kitchen","nhà bếp",8,"home:kitchen",1,"S"],["lamp","cái đèn",8,"home:lamp",1,"S"],["living room","phòng khách",8,"home:living room",1,"S"],["mirror","cái gương",8,"home:mirror",1,"S"],["phone","điện thoại",8,"home:phone",1,"S"],["picture","bức tranh",8,"home:picture",1,"S"],["sofa","ghế sô-pha",8,"home:sofa",1,"S"],["table","cái bàn",8,"home:table",1,"S"],["TV","ti vi",8,"home:TV",1,"S"],["wall","bức tường",8,"home:wall",1,"S"],["flat/apartment","căn hộ (flat)",8,"",0,"S"],["armchair","ghế bành",8,"",0,"S"],["bath","bồn tắm",8,"",0,"S"],["bookcase","tủ sách, giá sách",8,"",0,"S"],["dining room","phòng ăn",8,"",0,"S"],["hall","hành lang, sảnh",8,"",0,"S"],["home","nhà (nơi mình ở)",8,"",0,"S"],["mat","tấm thảm nhỏ",8,"",0,"S"],["photo","bức ảnh",8,"",0,"S"],["room","căn phòng",8,"",0,"S"],["rug","tấm thảm",8,"",0,"S"],["thing","đồ vật",8,"",0,"S"],["alien","người ngoài hành tinh",9,"space:alien",1,"S"],["badminton","cầu lông",9,"sports:badminton",1,"S"],["ball","quả bóng",9,"toys:ball",1,"SL"],["balloon","bóng bay",9,"toys:balloon",1,"S"],["baseball","bóng chày",9,"sports:baseball",1,"S"],["basketball","bóng rổ",9,"sports:basketball",1,"S"],["boat","con thuyền",9,"toys:boat",1,"SL"],["doll","búp bê",9,"toys:doll",1,"SL"],["drawing","vẽ tranh",9,"sports:drawing",1,"S"],["fishing","câu cá",9,"sports:fishing",1,"S"],["football/soccer","bóng đá",9,"sports:football",1,"S"],["game","trò chơi điện tử",9,"toys:game",1,"S"],["guitar","đàn ghi-ta",9,"music:guitar",1,"S"],["hockey","khúc côn cầu",9,"sports:hockey",1,"S"],["kite","cái diều",9,"toys:kite",1,"SL"],["piano","đàn piano",9,"music:piano",1,"S"],["radio","đài, radio",9,"music:radio",1,"S"],["robot","người máy",9,"toys:robot",1,"SL"],["skateboard","ván trượt",9,"toys:skateboard",1,"SL"],["song","bài hát",9,"music:song",1,"S"],["table tennis","bóng bàn",9,"sports:table tennis",1,"S"],["teddy","gấu bông",9,"toys:teddy",1,"SL"],["tennis","quần vợt",9,"sports:tennis",1,"S"],["skipping rope","dây nhảy",9,"toys:skipping rope",1,"L"],["scooter","xe trượt scooter",9,"toys:scooter",1,"L"],["yoyo","cái yo-yo",9,"toys:yoyo",1,"L"],["play football","chơi bóng đá",9,"u:play football",1,"L"],["play tennis","chơi quần vợt",9,"u:play tennis",1,"L"],["ride a horse","cưỡi ngựa",9,"u:ride a horse",1,"L"],["ride a bike","đạp xe",9,"u:ride a bike",1,"L"],["rollerblade","trượt patin",9,"u:rollerblade",1,"L"],["toe touch","chạm ngón chân",9,"u:toe touch",1,"L"],["arm circle","xoay tay",9,"u:arm circle",1,"L"],["sit up","gập bụng",9,"u:sit up",1,"L"],["star jump","bật nhảy sao",9,"u:star jump",1,"L"],["hop","nhảy lò cò",9,"u:hop",1,"L"],["bat","cây gậy đánh bóng",9,"",0,"S"],["board game","trò chơi cờ bàn",9,"",0,"S"],["hit","đánh (bóng)",9,"",0,"S"],["hobby","sở thích",9,"",0,"S"],["monster","quái vật",9,"",0,"S"],["music","âm nhạc",9,"",0,"S"],["skateboarding","môn trượt ván",9,"",0,"S"],["sport","thể thao",9,"",0,"S"],["tennis racket","vợt tennis",9,"",0,"S"],["toy","đồ chơi",9,"",0,"S"],["catch","bắt",10,"actions:catch",1,"S"],["clap","vỗ tay",10,"actions:clap",1,"S"],["close","đóng",10,"actions:close",1,"S"],["count","đếm",10,"verbs2:count",1,"S"],["draw","vẽ",10,"actions:draw",1,"S"],["drink","uống",10,"actions:drink",1,"S"],["drive","lái xe",10,"verbs2:drive",1,"S"],["eat","ăn",10,"actions:eat",1,"S"],["find","tìm thấy",10,"verbs2:find",1,"S"],["go to bed","đi ngủ",10,"routine:go to bed",1,"S"],["jump","nhảy",10,"actions:jump",1,"S"],["kick","đá",10,"actions:kick",1,"S"],["listen","lắng nghe",10,"actions:listen",1,"S"],["look","nhìn",10,"actions:look",1,"S"],["open","mở",10,"actions:open",1,"S"],["play","chơi",10,"actions:play",1,"S"],["read","đọc",10,"actions:read",1,"S"],["run","chạy",10,"actions:run",1,"SL"],["sing","hát",10,"actions:sing",1,"S"],["sit","ngồi",10,"actions:sit",1,"S"],["sleep","ngủ",10,"actions:sleep",1,"S"],["smile","mỉm cười",10,"actions:smile",1,"S"],["stand","đứng",10,"actions:stand",1,"S"],["swim","bơi",10,"actions:swim",1,"S"],["throw","ném",10,"actions:throw",1,"S"],["walk","đi bộ",10,"actions:walk",1,"S"],["wave","vẫy tay",10,"actions:wave",1,"S"],["write","viết",10,"actions:write",1,"S"],["ask","hỏi",10,"",0,"S"],["bounce","đập bóng cho nảy",10,"",0,"S"],["choose","chọn",10,"",0,"S"],["come","đến, lại đây",10,"",0,"S"],["fly","bay",10,"",0,"S"],["get","lấy, nhận được",10,"",0,"S"],["give","đưa, cho",10,"",0,"S"],["go","đi",10,"",0,"S"],["go to sleep","chìm vào giấc ngủ",10,"",0,"S"],["hold","cầm, giữ",10,"",0,"S"],["know","biết",10,"",0,"S"],["like","thích",10,"",0,"S"],["live","sống, ở",10,"",0,"S"],["look at","nhìn vào",10,"",0,"S"],["make","làm, làm ra",10,"",0,"S"],["pick up","nhặt lên",10,"",0,"S"],["point","chỉ tay vào",10,"",0,"S"],["put","đặt, để",10,"",0,"S"],["ride","đi (xe đạp), cưỡi",10,"",0,"S"],["say","nói",10,"",0,"S"],["see","nhìn thấy",10,"",0,"S"],["show","cho xem",10,"",0,"S"],["start","bắt đầu",10,"",0,"S"],["stop","dừng lại",10,"",0,"S"],["take a photo/picture","chụp ảnh",10,"",0,"S"],["talk","nói chuyện",10,"",0,"S"],["tell","kể, bảo",10,"",0,"S"],["try","thử",10,"",0,"S"],["want","muốn",10,"",0,"S"],["afternoon","buổi chiều",11,"time:afternoon",1,"S"],["beach","bãi biển",11,"weather:beach",1,"S"],["birthday","sinh nhật",11,"time:birthday",1,"S"],["evening","buổi tối",11,"time:evening",1,"S"],["flower","bông hoa",11,"weather:flower",1,"S"],["morning","buổi sáng",11,"time:morning",1,"S"],["night","ban đêm",11,"time:night",1,"S"],["sand","cát",11,"weather:sand",1,"S"],["sea","biển",11,"weather:sea",1,"S"],["sun","mặt trời",11,"weather:sun",1,"S"],["today","hôm nay",11,"time:today",1,"S"],["tree","cái cây",11,"weather:tree",1,"S"],["year","năm",11,"time:year",1,"S"],["sunny","có nắng",11,"weather:sunny",1,"L"],["rainy","có mưa",11,"weather:rainy",1,"L"],["cloudy","nhiều mây",11,"weather:cloudy",1,"L"],["windy","có gió",11,"weather:windy",1,"L"],["stormy","có bão",11,"weather:stormy",1,"L"],["day","ngày",11,"",0,"S"],["end","cuối, kết thúc",11,"",0,"S"],["Monday","thứ Hai",11,"time:Monday",0,"L"],["Tuesday","thứ Ba",11,"time:Tuesday",0,"L"],["Wednesday","thứ Tư",11,"time:Wednesday",0,"L"],["Thursday","thứ Năm",11,"time:Thursday",0,"L"],["Friday","thứ Sáu",11,"time:Friday",0,"L"],["Saturday","thứ Bảy",11,"time:Saturday",0,"L"],["Sunday","Chủ nhật",11,"time:Sunday",0,"L"],["bike","xe đạp",12,"transport:bike",1,"S"],["bookshop","hiệu sách",12,"places:bookshop",1,"S"],["bus","xe buýt",12,"transport:bus",1,"S"],["car","ô tô",12,"transport:car",1,"S"],["helicopter","trực thăng",12,"transport:helicopter",1,"S"],["lorry/truck","xe tải",12,"transport:lorry",1,"S"],["motorbike","xe máy",12,"transport:motorbike",1,"S"],["park","công viên",12,"places:park",1,"S"],["plane","máy bay",12,"transport:plane",1,"S"],["playground","sân chơi",12,"places:playground",1,"S"],["ship","tàu thuỷ",12,"transport:ship",1,"S"],["shop/store","cửa hàng",12,"places:shop",1,"S"],["street","đường phố",12,"places:street",1,"S"],["train","tàu hoả",12,"transport:train",1,"S"],["zoo","sở thú",12,"places:zoo",1,"S"],["farm","nông trại",12,"places:farm",1,"L"],["beautiful","đẹp",13,"opposites:beautiful",1,"S"],["behind","ở phía sau",13,"position:behind",1,"S"],["between","ở giữa",13,"position:between",1,"S"],["big","to",13,"opposites:big",1,"S"],["clean","sạch",13,"opposites:clean",1,"S"],["dirty","bẩn",13,"opposites:dirty",1,"S"],["good","tốt",13,"opposites:good",1,"S"],["in","ở trong",13,"position:in",1,"S"],["in front of","ở phía trước",13,"position:in front of",1,"S"],["long","dài",13,"opposites:long",1,"S"],["new","mới",13,"opposites:new",1,"S"],["next to","ở bên cạnh",13,"position:next to",1,"S"],["old","già, cũ",13,"opposites:old",1,"SL"],["on","ở trên",13,"position:on",1,"S"],["short","ngắn, thấp",13,"opposites:short",1,"SL"],["small","nhỏ",13,"opposites:small",1,"S"],["under","ở dưới",13,"position:under",1,"S"],["young","trẻ",13,"opposites:young",1,"SL"],["tall","cao",13,"opposites:tall",1,"L"],["closed","(cửa) đang đóng",13,"",0,"S"],["here","ở đây",13,"position:here",0,"S"],["there","ở đằng kia, ở đó",13,"position:there",0,"S"],["ugly","xấu xí",13,"",0,"S"]],"C":[["Bố chào: “Hello!” rồi hỏi: “What's your name?”","Hello! / Hi! My name is …","hello, Hi!, what, your, my, name"],["“How old are you?”","I'm six. (I am six.)","how old, I, be"],["“How are you?”","I'm fine, thank you. / Fine, thanks.","how, thank you, thanks"],["Bố chào tạm biệt: “Goodbye!”","Bye! / Goodbye! / See you!","bye, goodbye, See you!"],["Bố cầm cái bút: “What's this?”","It's a pen.","this, it, a"],["Bố chỉ quả táo/cái cửa ở xa: “What's that?”","It's an apple. / It's a door.","that, an"],["Bố cầm mấy quyển sách: “What are these?”","They're books.","these, they"],["Bố chỉ mấy cái ghế ở xa: “What are those?”","They're chairs.","those"],["“Where's your bag?”","It's on the chair. (tuỳ chỗ thật)","where, the"],["Bố chỉ ảnh mẹ: “Who's this?”","This is my mum. / She's my mum.","who, she"],["Bố chỉ ảnh ông/bố: “Who's he?”","He's my grandpa.","he"],["“Have you got a dog?”","Yes, I have. / No, I haven't.","have got, yes, no"],["“Can you swim?”","Yes, I can. / No, I can't.","can"],["“Do you like bananas?”","Yes, I do. / No, I don't.","do"],["Bố cầm cặp của bé: “Whose bag is this?”","It's mine. / It's my bag.","whose, mine"],["Bố cầm sách của bố: “Is this your book?”","No, it isn't. It's yours.","not, yours"],["“Which colour do you like, red or blue?”","Red. / I like red.","which, or"],["Bố đặt vài đồ vật: “How many pens?”","Three.","how many"],["“Would you like a banana?”","Yes, please. / No, thank you.","would like, please"],["“Let's play football!”","OK! / Great! / Cool!","let's, OK, great"],["Nói bằng tiếng Anh: “Tớ có một con mèo và một con chó.”","I've got a cat and a dog.","and, have"],["“Tớ thích táo nhưng tớ không thích chuối.”","I like apples, but I don't like bananas.","but"],["“Bạn ấy (bạn gái) chơi với tớ.”","She plays with me.","with, me"],["“Chúng tớ thích trường học. Cô giáo yêu chúng tớ.”","We like school. The teacher loves us.","we, us"],["“Tớ có rất nhiều đồ chơi.”","I've got a lot of toys. / lots of toys.","a lot of, lots of"],["“Tớ thích nó lắm.” (nói 2 cách)","I like it a lot. / I like it lots.","a lot, lots"],["“Con mèo này rất to.”","This cat is very big.","very"],["“Đây là quà cho bạn.”","This is for you.","for, you"],["“Tớ đến từ Việt Nam.”","I'm from Viet Nam.","from"],["“Tớ đang ở nhà.” / “Tớ ở trường.”","I'm at home. / I'm at school.","at"],["“Tớ đi đến công viên.”","I go to the park.","to"],["“Tớ muốn một ít nước.”","I want some water.","some"],["“Bức tranh vẽ một con mèo.” (a picture …)","It's a picture of a cat.","of"],["“Câu chuyện này kể về một con khỉ.”","This story is about a monkey.","about"],["“Làm lại lần nữa đi!” / “Đi ngay bây giờ!”","Again! / Do it again. / Let's go now!","again, now"],["“Tớ ăn sáng, sau đó tớ đi học.”","I have breakfast, then I go to school.","then"],["“Tớ cũng thế!” / “Tớ cũng thích nó.”","Me too! / I like it too.","me too, too"],["Bé làm rơi đồ của bạn thì nói gì? Bạn xin lỗi thì đáp gì?","Sorry! — Don't worry! / That's OK.","sorry, don't worry"],["Bạn làm đúng/giỏi thì khen thế nào? Vui quá thì reo lên thế nào?","Well done! / Hooray! / Wow!","well done, Hooray!, wow!"],["Không nghe rõ thì hỏi lại thế nào? Ngạc nhiên thì hỏi lại thế nào?","Pardon? — Really?","pardon, really"],["Làm rơi đồ thì kêu thế nào? Bố nói đúng thì đáp thế nào?","Oh! / Oh dear! — Right! / That's right.","oh, oh dear, right"],["Gọi cô giáo / thầy giáo bằng tiếng Anh thế nào?","Miss … / Mrs … / Mr …","Miss, Mrs, Mr"],["“Cái này của bạn ấy (trai) / bạn ấy (gái) / chúng tớ / họ.”","It's his. / It's hers. / It's ours. / It's theirs.","his, hers, ours, theirs"],["“Đây là nhà của chúng tớ. Kia là nhà của họ.”","This is our house. That's their house.","our, their"],["“Đây là anh ấy. Đây là mũ của anh ấy. Đây là mũ của chị ấy.”","This is him. This is his hat. This is her hat.","him, her"],["“Tớ thích họ.” (chỉ các bạn)","I like them.","them"],["“Con mèo ở trong giường của nó.”","The cat is in its bed.","its"],["“Bạn có nhiều bút chì không?” (bố hỏi, bé đáp)","Have you got many pencils? — Yes, I have.","many"],["“Tớ đói quá, vì vậy tớ ăn bánh.”","I'm hungry, so I eat cake.","so"],["Bố nói: “Well, … let me see.” rồi hỏi bé “well” ở đây là gì (chỉ cần hiểu: “ừm, à”).","(Hiểu nghĩa “ừm/à”)","well"]]};
+const KTN = KT.W.length, KTC = KT.C.length, KT_MIN = 10;
+const ktS = () => S.kt || (S.kt = { w: {}, c: {} });
+const ktAlts = en => { const p = en.split('/').map(x => x.trim()), b = p[0].split(' ');
+  return [p[0]].concat(p.slice(1).map(x => { const xs = x.split(' '); return xs.length < b.length ? b.slice(0, b.length - xs.length).concat(xs).join(' ') : x; })); };
+const ktWord = i => { const r = KT.W[i], w = r[3] && BYID[r[3]] || null; return { i, en: r[0], alts: ktAlts(r[0]), vi: r[1], g: r[2], id: r[3], w, pic: r[4] === 1 && w ? w : null, src: r[5] }; };
+const ktDoneW = () => Object.values(ktS().w).filter(r => r.f).length;
+const ktDoneC = () => Object.values(ktS().c).filter(r => r.f).length;
+const ktPct = () => { const d = ktDoneW() + ktDoneC(); return d ? Math.max(1, Math.floor(d * 100 / (KTN + KTC))) : 0; };
+const ktNextW = g => { const W = ktS().w; for (let i = 0; i < KTN; i++) if ((g == null || KT.W[i][2] === g) && !(W[i] && W[i].f)) return i; return -1; };
+const ktNextC = () => { const C = ktS().c; for (let i = 0; i < KTC; i++) if (!(C[i] && C[i].f)) return i; return -1; };
+const ktInG = g => KT.W.reduce((a, r, i) => (r[2] === g && a.push(i), a), []);
+/* 4 kỹ năng của 1 từ đã hỏi: 1 đạt · 0 chưa đạt (kể cả không hỏi vì nói và nghe đều chưa được) */
+const ktSk = r => { const s = r.S === 1 ? 1 : 0, l = (r.L === 1 || s) ? 1 : 0; return { L: l, S: s, R: r.R === 1 ? 1 : 0, W: r.W === 1 ? 1 : 0 }; };
+const ktVerdict = r => { if (!r || !r.f) return 'Chưa hỏi'; const k = ktSk(r); return k.L && k.S && k.R && k.W ? 'Vững cả 4 kỹ năng' : (k.L || k.S) ? 'Biết một phần' : 'Chưa biết'; };
+const ktNorm = s => String(s || '').toLowerCase().replace(/[’‘`]/g, "'").replace(/[^a-z' ]/g, ' ').replace(/\s+/g, ' ').trim();
+let KTSES = null;
+
+function ktStart(){
+  Sfx.musicOff(); KTSES = null;
+  const dw = ktDoneW(), dc = ktDoneC(), done = dw + dc === KTN + KTC, started = dw + dc > 0;
+  const row = (gi, name) => { const ids = ktInG(gi), n = ids.filter(i => (ktS().w[i] || {}).f).length;
+    const st = n >= ids.length ? `<em class="ok">Xong ${n}/${ids.length}</em>` : n ? `<em class="on">Đang làm ${n}/${ids.length}</em>` : `<em>Chưa làm · ${ids.length}</em>`;
+    return `<button class="ktrow ${n && n < ids.length ? 'cur' : ''}" data-a="ktg" data-g="${gi}"><b>${esc(name)}</b>${st}</button>`; };
+  $app.innerHTML = topBar('Kiểm tra vốn từ', `${esc(curKid().name)} · hỏi hết ${KTN} từ, ${KTC} mẫu câu`) +
+    `<div class="panel ktsum"><div class="ktl"><b>Từ vựng</b><span>${dw} / ${KTN}</span></div><div class="ktb"><i style="width:${dw * 100 / KTN}%"></i></div>
+      <div class="ktl"><b>Mẫu câu</b><span>${dc} / ${KTC}</span></div><div class="ktb"><i style="width:${dc * 100 / KTC}%"></i></div>
+      <p class="note">Mỗi buổi khoảng ${KT_MIN} phút. Thoát giữa chừng không mất kết quả. Bố mẹ ngồi cạnh để xác nhận phần nói và đọc câu hỏi mẫu câu cho bé.</p></div>
+    <div class="ktsec">THEO CHỦ ĐỀ</div><div class="ktlist">${KT.G.map((g, gi) => row(gi, g)).join('')}
+      <button class="ktrow" data-a="ktc"><b>Mẫu câu (bố mẹ hỏi, bé trả lời)</b>${dc >= KTC ? `<em class="ok">Xong ${dc}/${KTC}</em>` : dc ? `<em class="on">Đang làm ${dc}/${KTC}</em>` : `<em>Chưa làm · ${KTC}</em>`}</button></div>
+    ${done ? '<p class="note" style="text-align:center">Bé đã làm xong cả bài kiểm tra 🎉</p>' : `<button class="btn ktgo" data-a="ktrun">${started ? 'LÀM TIẾP' : 'BẮT ĐẦU'} · ${KT_MIN} PHÚT</button>`}
+    <button class="linkb ktrep" data-a="ktrep">Bố mẹ: xem kết quả và xuất file</button>` + navBar(3);
+  navOn();
+  on('ktrun', () => ktRun(null));
+  on('ktg', b => ktRun(+b.dataset.g));
+  on('ktc', () => ktRun('c'));
+  on('ktrep', () => go(ktReport));
+}
+function ktRun(g){ KTSES = { t0: Date.now(), g, n: 0 }; ktNext(); }
+function ktNext(){
+  if (!KTSES) return go(ktStart);
+  if (KTSES.n && Date.now() - KTSES.t0 > KT_MIN * 60000) return go(ktBreak);
+  if (KTSES.g === 'c') { const c = ktNextC(); if (c >= 0) return go(ktSent, c); KTSES.g = null; }
+  let i = KTSES.g != null ? ktNextW(KTSES.g) : -1;
+  if (i < 0) i = ktNextW(null);
+  if (i >= 0) { ktS().w[i] = { t: Date.now() }; save(); return go(ktSay, i); }
+  const c = ktNextC(); if (c >= 0) return go(ktSent, c);
+  go(ktReport);
+}
+function ktBreak(){
+  $app.innerHTML = topBar('Nghỉ chút nhé!', '', '', ktStart) + talk(`Bé làm được ${KTSES.n} câu trong ${KT_MIN} phút rồi. Giỏi lắm! Mình nghỉ một chút nhé.`, 'happy') +
+    `<div class="ulist"><button class="btn" style="--c:var(--sun);--d:var(--sun-d)" data-a="more">Làm thêm ${KT_MIN} phút</button><button class="btn" style="--c:var(--lilac);--d:var(--lilac-d)" data-a="out">Về trang kiểm tra</button></div>`;
+  on('more', () => { KTSES.t0 = Date.now(); KTSES.n = 0; ktNext(); });
+  on('out', () => go(ktStart));
+}
+function ktFinish(i){ const r = ktS().w[i]; r.f = 1; r.t = Date.now(); save(); if (KTSES) KTSES.n++; ktNext(); }
+function ktHead(i, skill){
+  const k = ktWord(i), ids = ktInG(k.g), n = ids.filter(j => (ktS().w[j] || {}).f).length;
+  return `<div class="top"><button class="ib" data-a="ktx" aria-label="Thoát, kết quả vẫn được lưu">${ICON.x}</button><div class="prog"><i style="width:${n * 100 / ids.length}%"></i></div><span class="chipc">${n + 1}/${ids.length}</span></div>
+    <div class="ktlab">${esc(KT.G[k.g])} · ${skill}</div>`;
+}
+const ktPrompt = k => `<div class="ktpr">${k.pic ? `<div class="bigpic">${pic(k.pic)}</div>` : ''}<div class="ktvi">${esc(k.vi)}</div></div>`;
+function ktOpts(k){
+  const pool = KT.W.map((r, j) => j).filter(j => j !== k.i && KT.W[j][1] !== k.vi && ktAlts(KT.W[j][0])[0] !== k.alts[0]);
+  const usePic = !!k.pic, key = j => { const o = ktWord(j); return usePic ? (o.pic ? picKey(o.pic) : null) : o.vi; };
+  const seen = new Set([usePic ? picKey(k.pic) : k.vi]), out = [];
+  const take = list => shuffle(list).forEach(j => { const kk = key(j); if (out.length < 3 && kk && !seen.has(kk)) { seen.add(kk); out.push(j); } });
+  take(pool.filter(j => KT.W[j][2] === k.g)); take(pool);
+  const all = shuffle([k.i].concat(out));
+  return { all, html: all.map(j => { const o = ktWord(j); return usePic ? `<button class="popt" data-a="kto" data-j="${j}">${pic(o.pic)}</button>` : `<button class="opt ktvo" data-a="kto" data-j="${j}">${esc(o.vi)}</button>`; }).join(''), usePic };
+}
+/* nghe bé nói, trả về {score, heard, eng}; chọn cách nghe như phần Nói tên hình (đã sửa lỗi treo) */
+async function ktHear(alts, st){
+  const a0 = alts[0], mx = a0.split(' ').length > 3 ? 9000 : 6000, t0 = Date.now();
+  if ((useJudge() || useASR()) && !asrFn && !azureOn()) loadASR().catch(() => {});
+  const bestOf = list => alts.map(a => scoreSay(a, list)).reduce((x, y) => y.score > x.score ? y : x);
+  let res, eng = '';
+  const rec = async () => { st('Mochi đang nghe… nói xong bấm 🎤 để dừng'); const r = await recordUtter(mx); if (!r.blob || !r.spoke) throw 'no-speech'; st('Mochi đang chấm…'); return blobTo16k(r.blob); };
+  try {
+    if (azureOn()) { eng = 'azure'; const f = await rec();
+      try { res = await withTimeout(azureAssess(f, a0), 20000, 'azure'); azFail = 0; } catch (e) { azFail = 2; throw 'retry'; }
+      if (res.nomatch) throw 'no-speech'; }
+    else if (MOBILE && useJudge() && asrFn) { eng = 'cham'; const f = await rec();
+      try { for (const a of alts.slice(0, 2)) { const j = await withTimeout(wjudge(f, a), 20000, 'cham'); if (!res || j.score > res.score) res = j; if (res.score >= PASS) break; } }
+      catch (e) { judgeBad = 2; micLog({ ev: 'loi', a: a0, eng, ms: Date.now() - t0, err: String(e && e.message || e).slice(0, 120), kt: 1 }); throw 'retry'; } }
+    else if (useASR() && asrFn) { eng = 'asr'; const f = await rec();
+      try { const text = await withTimeout(asrFn(f), 20000, 'nghe'); res = bestOf([{ t: text }]);
+        if (res.score < PASS) { const v = await withTimeout(asrVerify(f, a0, text), 20000, 'nghe'); if (v && v.score > res.score) res = { score: v.score, heard: text, hit: [] }; } }
+      catch (e) { asrFail = true; micLog({ ev: 'loi', a: a0, eng, ms: Date.now() - t0, err: String(e && e.message || e).slice(0, 120), kt: 1 }); throw 'retry'; } }
+    else { eng = 'chrome'; st('Mochi đang nghe… bé nói đi'); listenOnce.hint = a0;
+      const r = await listenOnce(mx > 6000 ? 8000 : 5000); res = bestOf(r.alts);
+      if (r.audio && useJudge() && asrFn) { st('Mochi đang chấm…');
+        try { const j = await withTimeout(wjudge(await blobTo16k(r.audio), a0), 20000, 'cham'); res = judgeMix(res, j); eng = 'chrome+cham'; } catch (e) { judgeBad++; } } }
+  } catch (e) { micLog({ ev: e === 'no-speech' ? 'im-lang' : 'loi', a: a0, eng, ms: Date.now() - t0, err: String(e && e.message || e).slice(0, 60), kt: 1 }); throw e; }
+  micLog({ ev: 'noi', a: a0, eng, ms: Date.now() - t0, sc: res.score, h: String(res.heard || '').slice(0, 80), kt: 1 });
+  return { score: res.score, heard: String(res.heard || ''), eng };
+}
+function ktMic(alts, onRes){
+  const micb = document.getElementById('micb'), stEl = document.getElementById('ktst'); let busy = false;
+  const st = t => { if (document.body.contains(stEl)) stEl.textContent = t; };
+  if (!micb) return;
+  on('ktmic', async () => {
+    if (busy) { if (recStop) recStop(); return; }
+    busy = true; stopSpeak(); micb.classList.add('on'); micb.querySelector('.ml').textContent = 'Đang nghe…'; Sfx.tap();
+    try { const r = await ktHear(alts, st); if (!document.body.contains(micb)) return; onRes(r); }
+    catch (e) { if (!document.body.contains(micb)) return;
+      st(e === 'no-speech' || e === 'aborted' ? 'Mochi chưa nghe thấy gì. Bé nói to và rõ hơn rồi bấm 🎤 lại nhé.' : e === 'retry' ? 'Máy chấm đang chậm hoặc lỗi mạng. Bấm 🎤 nói lại, Mochi đổi sang cách nghe khác.' : (MIC_ERR[e] ? MIC_ERR[e].replace(/<[^>]+>/g, '') : 'Micro chưa dùng được.') + ' Bố mẹ nghe bé nói rồi bấm Đúng hoặc Sai nhé.'); }
+    finally { busy = false; if (document.body.contains(micb)) { micb.classList.remove('on'); micb.querySelector('.ml').textContent = 'Bấm rồi nói'; } }
+  });
+}
+const ktMicHtml = () => micOn() ? `<button class="mic" data-a="ktmic" id="micb"><span class="mi">🎤</span><span class="ml">Bấm rồi nói</span></button><p class="note" id="ktst"></p>`
+  : '<p class="note" id="ktst">Máy này chưa dùng được micro: bố mẹ nghe bé nói rồi bấm Đúng hoặc Sai.</p>';
+const ktStopMic = () => { try { recStop && recStop(); } catch (e) {} };
+function ktExit(){ on('ktx', () => { ktStopMic(); save(); go(ktStart); }); }
+
+/* Bước 1 · Nói */
+function ktSay(i){
+  const k = ktWord(i), r = ktS().w[i];
+  $app.innerHTML = ktHead(i, 'NÓI') + `<h2 class="ktq">Nói từ này bằng tiếng Anh</h2><div class="stage">${ktPrompt(k)}${ktMicHtml()}</div>
+    <div class="ktpar"><b>Bố mẹ xác nhận</b><div class="row2"><button class="btn" data-a="kty" style="--c:var(--mint);--d:var(--mint-d)">Đúng</button><button class="btn" data-a="ktn" style="--c:var(--coral);--d:var(--coral-d)">Sai</button></div>
+      <p class="note">Không có bố mẹ bên cạnh thì bấm “Tiếp”: app lấy điểm máy chấm và ghi “chưa xác nhận”.</p></div>
+    <button class="btn" data-a="ktnx" style="--c:var(--sky);--d:var(--sky-d)" hidden>Tiếp ➜</button>
+    <button class="ktno" data-a="ktunk">Bé chưa biết từ này</button>`;
+  ktExit();
+  const next = () => { ktStopMic(); save(); go(r.S === 1 ? ktWrite : ktListen, i); };
+  ktMic(k.alts, res => { if (r.sc == null || res.score >= r.sc) { r.sc = res.score; r.h = res.heard; r.eng = res.eng; }
+    document.getElementById('ktst').textContent = `Máy chấm: ${r.sc} điểm${r.sc >= PASS ? '' : ' (chưa đạt)'}. Bé có thể nói lại.`; $app.querySelector('[data-a="ktnx"]').hidden = false; save(); });
+  on('kty', () => { r.S = 1; r.pc = 1; next(); });
+  on('ktn', () => { r.S = 0; r.pc = 1; next(); });
+  on('ktnx', () => { r.S = (r.sc || 0) >= PASS ? 1 : 0; delete r.pc; next(); });
+  on('ktunk', () => { r.S = 0; r.unk = 1; next(); });
+}
+/* Bước 2 · Nghe (chỉ khi bé chưa nói được) */
+function ktListen(i){
+  const k = ktWord(i), r = ktS().w[i];
+  if (!TTS) { r.L = 0; r.nl = 1; return ktFinish(i); }
+  const o = ktOpts(k);
+  $app.innerHTML = ktHead(i, 'NGHE') + `<h2 class="ktq">Nghe rồi chọn ${o.usePic ? 'đúng hình' : 'đúng nghĩa'}</h2><div class="stage"><button class="say hero" data-a="ktsay" aria-label="Nghe lại">🔊</button>
+    <div class="${o.usePic ? 'popts n4' : 'opts'}">${o.html}</div></div><button class="ktno" data-a="ktunk">Bé chưa biết</button>`;
+  ktExit();
+  const sayIt = () => speak(k.alts[0], { rate: .8 });
+  on('ktsay', sayIt); later(sayIt, 400);
+  const fin = ok => { r.L = ok ? 1 : 0; save(); if (ok) go(ktWrite, i); else ktFinish(i); };
+  on('kto', b => { const j = +b.dataset.j; r.lc = KT.W[j][0]; fin(j === i); });
+  on('ktunk', () => { r.unk = 1; fin(false); });
+}
+/* Bước 3 · Viết: bé tự gõ cả từ, không có ô chữ gợi ý */
+function ktWrite(i){
+  const k = ktWord(i), r = ktS().w[i]; let typed = '';
+  const rows = ['qwertyuiop', 'asdfghjkl', 'zxcvbnm'];
+  $app.innerHTML = ktHead(i, 'VIẾT') + `<h2 class="ktq">Viết từ tiếng Anh</h2><div class="stage">${ktPrompt(k)}<div class="ktin" id="ktin" aria-live="polite"><span></span><i></i></div>
+    <div class="ktkb">${rows.map(rw => `<div>${[...rw].map(c => `<button class="kk" data-a="ktk" data-v="${c}">${c}</button>`).join('')}</div>`).join('')}<div><button class="kk" data-a="ktk" data-v="'">'</button><button class="kk ktsp" data-a="ktk" data-v=" ">cách</button><button class="kk kdel" data-a="ktdel" aria-label="Xoá">⌫</button></div></div></div>
+    <button class="btn ktgo" data-a="ktok">XONG</button><button class="ktno" data-a="ktunk">Bé chưa biết viết</button>`;
+  ktExit();
+  const show = () => { document.querySelector('#ktin span').textContent = typed; };
+  on('ktk', b => { if (typed.length < 30) { typed += b.dataset.v; Sfx.tap(); show(); } });
+  on('ktdel', () => { typed = typed.slice(0, -1); show(); });
+  const fin = () => { r.wt = typed.trim(); r.W = r.wt && k.alts.some(a => ktNorm(a) === ktNorm(r.wt)) ? 1 : 0; save(); go(ktRead, i); };
+  on('ktok', () => { if (!typed.trim()) { r.unk = 1; } fin(); });
+  on('ktunk', () => { typed = ''; fin(); });
+}
+/* Bước 4 · Đọc: nhìn chữ tiếng Anh, chọn hình/nghĩa */
+function ktRead(i){
+  const k = ktWord(i), r = ktS().w[i], o = ktOpts(k);
+  $app.innerHTML = ktHead(i, 'ĐỌC') + `<h2 class="ktq">Đọc từ rồi chọn ${o.usePic ? 'đúng hình' : 'đúng nghĩa'}</h2><div class="stage"><div class="ktword">${esc(k.alts[0])}</div>
+    <div class="${o.usePic ? 'popts n4' : 'opts'}">${o.html}</div></div><button class="ktno" data-a="ktunk">Bé chưa đọc được</button>`;
+  ktExit();
+  on('kto', b => { const j = +b.dataset.j; r.R = j === i ? 1 : 0; r.rc = KT.W[j][0]; ktFinish(i); });
+  on('ktunk', () => { r.R = 0; ktFinish(i); });
+}
+/* Mẫu câu: bố mẹ đọc câu hỏi/gợi ý, bé trả lời; bố mẹ chấm */
+function ktSent(c){
+  const q = KT.C[c], r = ktS().c[c] = Object.assign({}, ktS().c[c] && !ktS().c[c].f ? ktS().c[c] : {});
+  const target = q[1].split(/\s+[\/—]\s+/)[0].replace(/\(.*?\)|…/g, '').replace(/[“”"]/g, '').trim();
+  $app.innerHTML = `<div class="top"><button class="ib" data-a="ktx" aria-label="Thoát, kết quả vẫn được lưu">${ICON.x}</button><div class="prog"><i style="width:${c * 100 / KTC}%"></i></div><span class="chipc">${c + 1}/${KTC}</span></div>
+    <div class="ktlab">MẪU CÂU · BỐ MẸ HỎI, BÉ TRẢ LỜI</div><div class="stage"><div class="ktcq">${esc(q[0])}</div>${ktMicHtml()}</div>
+    <details class="ktans"><summary>Bố mẹ xem đáp án</summary><p><b>${esc(q[1])}</b><br><small>Kiểm tra: ${esc(q[2])}</small></p></details>
+    <div class="ktpar"><b>Bố mẹ chấm</b><div class="ktg3"><button class="btn" data-a="ktcv" data-v="1" style="--c:var(--mint);--d:var(--mint-d)">Đúng</button><button class="btn" data-a="ktcv" data-v="0.5" style="--c:var(--sun);--d:var(--sun-d)">Gần đúng</button><button class="btn" data-a="ktcv" data-v="0" style="--c:var(--coral);--d:var(--coral-d)">Sai</button></div>
+      <p class="note">“Gần đúng”: bé trả lời được nhưng thiếu/sai một phần, hoặc cần bố mẹ gợi ý.</p></div>
+    <button class="ktno" data-a="ktunk">Bé chưa nói được</button>`;
+  on('ktx', () => { ktStopMic(); go(ktStart); });
+  ktMic([target], res => { r.sc = res.score; r.h = res.heard; r.eng = res.eng; document.getElementById('ktst').textContent = `Mochi nghe được: “${res.heard}”`; save(); });
+  const fin = v => { ktStopMic(); r.ok = v; r.f = 1; r.t = Date.now(); ktS().c[c] = r; save(); if (KTSES) KTSES.n++; ktNext(); };
+  on('ktcv', b => fin(+b.dataset.v));
+  on('ktunk', () => { r.unk = 1; fin(0); });
+}
+
+/* ===== Kết quả cho bố mẹ ===== */
+function ktStats(ids){ const W = ktS().w, d = ids.filter(i => (W[i] || {}).f), s = { n: ids.length, d: d.length, L: 0, S: 0, R: 0, W: 0 };
+  d.forEach(i => { const k = ktSk(W[i]); s.L += k.L; s.S += k.S; s.R += k.R; s.W += k.W; }); return s; }
+const ktP = (a, b) => b ? Math.round(a * 100 / b) + '%' : '–';
+function ktReport(){
+  Sfx.musicOff();
+  const all = ktStats(KT.W.map((r, i) => i)), C = ktS().c, cs = Object.values(C).filter(r => r.f);
+  const SKS = [['L', 'Nghe'], ['S', 'Nói'], ['R', 'Đọc'], ['W', 'Viết']], W = ktS().w;
+  const mark = v => v ? '✓' : '✗';
+  const wordRow = i => { const r = W[i], k = ktWord(i); if (!r || !r.f) return ''; const s = ktSk(r);
+    return `<tr><td>${esc(k.en)}<small>${esc(k.vi)}</small></td>${SKS.map(([x]) => `<td class="${s[x] ? 'g' : 'r'}">${mark(s[x])}</td>`).join('')}<td>${r.W ? '' : esc(r.wt || '')}</td></tr>`; };
+  $app.innerHTML = topBar('Kết quả của ' + esc(curKid().name), `Đã hỏi ${all.d}/${KTN} từ · ${cs.length}/${KTC} câu`, '', ktStart) +
+    `<div class="ktsk">${SKS.map(([x, n]) => `<div><small>${n}</small><b>${ktP(all[x], all.d)}</b></div>`).join('')}</div>
+    <p class="note">% tính trên các từ đã hỏi. Nói và nghe đều chưa được thì Đọc, Viết tính là chưa biết (không hỏi tiếp).</p>
+    <div class="ktsec">THEO CHỦ ĐỀ (NGHE · NÓI · ĐỌC · VIẾT) · CHẠM ĐỂ XEM TỪNG TỪ</div>
+    <div class="kttab">${KT.G.map((g, gi) => { const ids = ktInG(gi), s = ktStats(ids);
+      return `<details><summary><span>${esc(g)}<small>${s.d}/${s.n}</small></span>${SKS.map(([x]) => `<i>${ktP(s[x], s.d)}</i>`).join('')}</summary>${s.d ? `<table class="ktwt"><tr><th>Từ</th><th>Ng</th><th>Nói</th><th>Đọc</th><th>Viết</th><th>Bé gõ</th></tr>${ids.map(wordRow).join('')}</table>` : '<p class="note">Chưa hỏi chủ đề này.</p>'}</details>`; }).join('')}
+      <details><summary><span>Mẫu câu<small>${cs.length}/${KTC}</small></span><i>Đúng ${cs.filter(r => r.ok === 1).length}</i><i>Gần ${cs.filter(r => r.ok === .5).length}</i><i>Sai ${cs.filter(r => !r.ok).length}</i><i></i></summary>
+        ${cs.length ? `<table class="ktwt">${KT.C.map((q, c) => C[c] && C[c].f ? `<tr><td>${esc(q[1])}</td><td class="${C[c].ok === 1 ? 'g' : C[c].ok ? 'y' : 'r'}">${C[c].ok === 1 ? 'Đúng' : C[c].ok ? 'Gần' : 'Sai'}</td></tr>` : '').join('')}</table>` : '<p class="note">Chưa làm.</p>'}</details></div>
+    <div class="ktsec">XUẤT KẾT QUẢ</div>
+    <button class="btn ktbig" data-a="ktxl" style="--c:var(--mint);--d:var(--mint-d)">Tải file Excel kết quả<small>Từng từ × 4 kỹ năng, chữ bé gõ, câu bé nói, tổng hợp theo chủ đề, nhật ký micro</small></button>
+    ${navigator.canShare ? '<button class="btn ktbig" data-a="ktsh" style="--c:var(--sky);--d:var(--sky-d)">Chia sẻ file Excel (Zalo, email…)</button>' : ''}
+    <button class="btn ktbig" data-a="ktcp" style="--c:var(--sun);--d:var(--sun-d)">Sao chép tóm tắt dạng chữ<small>Dán vào tin nhắn gửi Claude để làm phiếu ôn giấy</small></button>
+    <button class="btn ktbig" data-a="ktap" style="--c:var(--lilac);--d:var(--lilac-d)">Áp kết quả vào lộ trình học<small>${ktS().ap ? 'Đã áp ngày ' + ktDay(ktS().ap) + '. ' : ''}Từ vững cả 4 kỹ năng: giãn lịch ôn. Từ biết một phần: ôn lại sớm. Từ chưa biết: để vào hàng học mới.</small></button>
+    <p class="note" id="ktmsg"></p>
+    <button class="linkb" data-a="ktclr">Xoá kết quả kiểm tra để làm lại từ đầu</button>`;
+  const msg = t => { document.getElementById('ktmsg').innerHTML = t; };
+  on('ktxl', () => { try { const b = ktXlsx(); const a = document.createElement('a'); a.href = URL.createObjectURL(b); a.download = ktFileName(); document.body.appendChild(a); a.click(); later(() => { URL.revokeObjectURL(a.href); a.remove(); }, 4000); msg('Đã tạo file <b>' + esc(ktFileName()) + '</b>. Nếu máy không tải về, bấm “Chia sẻ file” hoặc “Sao chép tóm tắt”.'); } catch (e) { msg('Chưa tạo được file: ' + esc(String(e && e.message || e))); } });
+  on('ktsh', async () => { try { const f = new File([ktXlsx()], ktFileName(), { type: XLSX_MIME }); if (navigator.canShare({ files: [f] })) await navigator.share({ files: [f], title: 'Kết quả kiểm tra vốn từ' }); else msg('Máy này chưa chia sẻ được file, bố mẹ dùng nút Tải file nhé.'); } catch (e) { if (e && e.name !== 'AbortError') msg('Chưa chia sẻ được: ' + esc(String(e.message || e))); } });
+  on('ktcp', async () => { const t = ktText(); try { await navigator.clipboard.writeText(t); msg('Đã sao chép tóm tắt (' + t.length + ' ký tự). Dán vào tin nhắn gửi Claude là xong.'); }
+    catch (e) { msg('Máy chưa cho sao chép tự động. Bố mẹ chọn và sao chép đoạn dưới đây:<textarea class="kttxt" readonly>' + esc(t) + '</textarea>'); } });
+  on('ktap', b => { if (!b.classList.contains('arm')) { b.classList.add('arm'); b.firstChild.textContent = 'Bấm lần nữa để áp kết quả '; return; } const n = ktApply(); b.classList.remove('arm'); msg(`Đã áp kết quả cho <b>${n}</b> từ có trong bài học của app.`); });
+  on('ktclr', b => { if (!b.classList.contains('arm')) { b.classList.add('arm'); b.textContent = 'Bấm lần nữa để xoá hẳn kết quả kiểm tra'; return; } S.kt = { w: {}, c: {} }; save(); go(ktStart); });
+}
+const ktDay = d => { const x = new Date(d * 864e5); return `${String(x.getUTCDate()).padStart(2, '0')}/${String(x.getUTCMonth() + 1).padStart(2, '0')}/${x.getUTCFullYear()}`; };
+const ktTime = ms => { const x = new Date(ms); return `${String(x.getDate()).padStart(2, '0')}/${String(x.getMonth() + 1).padStart(2, '0')}/${x.getFullYear()} ${String(x.getHours()).padStart(2, '0')}:${String(x.getMinutes()).padStart(2, '0')}`; };
+const ktFileName = () => `ket-qua-kiem-tra-${(curKid().name || 'be').normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd').replace(/Đ/g, 'D').replace(/[^A-Za-z0-9]+/g, '-').replace(/^-|-$/g, '').toLowerCase() || 'be'}-${ktDay(today()).split('/').reverse().join('-')}.xlsx`;
+/* áp kết quả: chỉ nâng/hạ hộp ôn của từ có trong app, không cộng sao, không tính là buổi học */
+function ktApply(){
+  const t = today(), W = ktS().w; let n = 0; S.m = S.m || {};
+  Object.keys(W).forEach(i => { const r = W[i], k = ktWord(+i); if (!r.f || !k.w) return; const id = k.id, sk = ktSk(r), s = S.w[id];
+    const allOk = sk.L && sk.S && sk.R && sk.W, none = !sk.L && !sk.S;
+    if (allOk) { if (!s) S.w[id] = { b: 3, d: t + INT[3], c: 1, x: 0 }; else if (s.b < 3) { s.b = 3; s.d = t + INT[3]; } }
+    else if (none) { if (s) { s.b = 0; s.d = t; } }
+    else { if (!s) S.w[id] = { b: 1, d: t, c: 0, x: 0 }; else if (s.b >= 3) { s.b = 1; s.d = t; } }
+    const m = S.m[id] || (S.m[id] = {});
+    ['L', 'S', 'R', 'W'].forEach(x => { const q = m[x];
+      if (sk[x]) { if (!q) m[x] = { b: 3, d: t + INT[3], n: 1, c: 1, t: 0 }; else if (q.b < 3) { q.b = 3; q.d = t + INT[3]; } }
+      else if (q && q.b >= 3) { q.b = 1; q.d = t; } });
+    if (!Object.keys(m).length) delete S.m[id];
+    n++; });
+  ktS().ap = t; save(); return n;
+}
+function ktText(){
+  const W = ktS().w, C = ktS().c, groups = { a: [], p: [], u: [] }, typos = [];
+  KT.W.forEach((row, i) => { const r = W[i]; if (!r || !r.f) return; const v = ktVerdict(r), k = ktSk(r);
+    const tag = `${row[0]}${v === 'Biết một phần' ? ` [${[['L', 'nghe'], ['S', 'nói'], ['R', 'đọc'], ['W', 'viết']].filter(([x]) => k[x]).map(x => x[1]).join(',')}]` : ''}`;
+    (v === 'Vững cả 4 kỹ năng' ? groups.a : v === 'Biết một phần' ? groups.p : groups.u).push(tag);
+    if (r.wt && !r.W) typos.push(`${row[0]} → ${r.wt}`); });
+  const all = ktStats(KT.W.map((r, i) => i));
+  return [`KẾT QUẢ KIỂM TRA VỐN TỪ · ${curKid().name} · xuất ${ktTime(Date.now())}`,
+    `Đã hỏi ${all.d}/${KTN} từ, ${Object.values(C).filter(r => r.f).length}/${KTC} mẫu câu. Đạt: Nghe ${ktP(all.L, all.d)}, Nói ${ktP(all.S, all.d)}, Đọc ${ktP(all.R, all.d)}, Viết ${ktP(all.W, all.d)}.`,
+    `\nVỮNG CẢ 4 KỸ NĂNG (${groups.a.length}): ${groups.a.join(', ')}`,
+    `\nBIẾT MỘT PHẦN (${groups.p.length}) [kỹ năng đạt]: ${groups.p.join(', ')}`,
+    `\nCHƯA BIẾT (${groups.u.length}): ${groups.u.join(', ')}`,
+    `\nBÉ VIẾT SAI (${typos.length}): ${typos.join('; ')}`,
+    `\nMẪU CÂU:`].concat(KT.C.map((q, c) => C[c] && C[c].f ? `- ${q[1]}: ${C[c].ok === 1 ? 'Đúng' : C[c].ok ? 'Gần đúng' : 'Sai'}${C[c].h ? ` (Mochi nghe: “${C[c].h}”)` : ''}` : '').filter(Boolean)).join('\n');
+}
+/* ===== File Excel (.xlsx) tự tạo, không cần thư viện ngoài ===== */
+const XLSX_MIME = 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet';
+const CRC_T = (() => { const t = new Uint32Array(256); for (let n = 0; n < 256; n++) { let c = n; for (let k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
+const crc32 = u => { let c = 0xFFFFFFFF; for (let i = 0; i < u.length; i++) c = CRC_T[(c ^ u[i]) & 255] ^ (c >>> 8); return (c ^ 0xFFFFFFFF) >>> 0; };
+function zipStore(files){
+  const enc = new TextEncoder(), parts = [], cen = []; let off = 0;
+  files.forEach(([name, text]) => { const nm = enc.encode(name), data = enc.encode(text), crc = crc32(data);
+    const h = new DataView(new ArrayBuffer(30)); h.setUint32(0, 0x04034b50, true); h.setUint16(4, 20, true); h.setUint16(6, 0x0800, true); h.setUint16(8, 0, true); h.setUint16(10, 0, true); h.setUint16(12, 0x21, true);
+    h.setUint32(14, crc, true); h.setUint32(18, data.length, true); h.setUint32(22, data.length, true); h.setUint16(26, nm.length, true); h.setUint16(28, 0, true);
+    const c = new DataView(new ArrayBuffer(46)); c.setUint32(0, 0x02014b50, true); c.setUint16(4, 20, true); c.setUint16(6, 20, true); c.setUint16(8, 0x0800, true); c.setUint16(10, 0, true); c.setUint16(12, 0, true); c.setUint16(14, 0x21, true);
+    c.setUint32(16, crc, true); c.setUint32(20, data.length, true); c.setUint32(24, data.length, true); c.setUint16(28, nm.length, true); c.setUint32(42, off, true);
+    parts.push(new Uint8Array(h.buffer), nm, data); cen.push(new Uint8Array(c.buffer), nm); off += 30 + nm.length + data.length; });
+  const cl = cen.reduce((a, x) => a + x.length, 0), e = new DataView(new ArrayBuffer(22));
+  e.setUint32(0, 0x06054b50, true); e.setUint16(8, files.length, true); e.setUint16(10, files.length, true); e.setUint32(12, cl, true); e.setUint32(16, off, true);
+  return new Blob(parts.concat(cen, [new Uint8Array(e.buffer)]), { type: XLSX_MIME });
+}
+const xEsc = s => String(s).replace(/[\u0000-\u0008\u000b\u000c\u000e-\u001f]/g, '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const xCol = n => { let s = ''; n++; while (n) { const m = (n - 1) % 26; s = String.fromCharCode(65 + m) + s; n = Math.floor((n - 1) / 26); } return s; };
+function xSheet(rows, widths, head = 1){
+  const body = rows.map((row, ri) => `<row r="${ri + 1}">${row.map((v, ci) => { if (v == null || v === '') return ''; const ref = xCol(ci) + (ri + 1), st = ri < head ? ' s="1"' : '';
+    return typeof v === 'number' ? `<c r="${ref}"${st}><v>${v}</v></c>` : `<c r="${ref}" t="inlineStr"${st}><is><t xml:space="preserve">${xEsc(v)}</t></is></c>`; }).join('')}</row>`).join('');
+  return `<?xml version="1.0" encoding="UTF-8" standalone="yes"?><worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">${head ? `<sheetViews><sheetView workbookViewId="0"><pane ySplit="${head}" topLeftCell="A${head + 1}" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews>` : ''}<cols>${widths.map((w, i) => `<col min="${i + 1}" max="${i + 1}" width="${w}" customWidth="1"/>`).join('')}</cols><sheetData>${body}</sheetData></worksheet>`;
+}
+function ktXlsx(){
+  const W = ktS().w, C = ktS().c, yn = v => v === 1 ? 'Đạt' : v === 0 ? 'Chưa đạt' : '';
+  const SRC = { S: 'Starters', L: 'Bài trên lớp', SL: 'Starters + trên lớp' }, ENG = { asr: 'Whisper', cham: 'Máy chấm', chrome: 'Chrome', 'chrome+cham': 'Chrome + máy chấm', azure: 'Azure' };
+  const all = ktStats(KT.W.map((r, i) => i));
+  const sum = [['Kết quả kiểm tra vốn từ tiếng Anh'], ['Bé', curKid().name], ['Xuất lúc', ktTime(Date.now())], ['Từ đã hỏi', all.d, 'trên', KTN], ['Mẫu câu đã hỏi', Object.values(C).filter(r => r.f).length, 'trên', KTC],
+    ['Áp vào lộ trình', ktS().ap ? ktDay(ktS().ap) : 'chưa'], [], ['Chủ đề', 'Số từ', 'Đã hỏi', 'Nghe đạt', 'Nói đạt', 'Đọc đạt', 'Viết đạt', 'Vững cả 4', '% Nghe', '% Nói', '% Đọc', '% Viết']];
+  const pct = (a, b) => b ? Math.round(a * 1000 / b) / 10 : '';
+  KT.G.map((g, gi) => [g, ktInG(gi)]).concat([['TỔNG', KT.W.map((r, i) => i)]]).forEach(([g, ids]) => { const s = ktStats(ids), v = ids.filter(i => ktVerdict(W[i]) === 'Vững cả 4 kỹ năng').length;
+    sum.push([g, s.n, s.d, s.L, s.S, s.R, s.W, v, pct(s.L, s.d), pct(s.S, s.d), pct(s.R, s.d), pct(s.W, s.d)]); });
+  sum.push([], ['Ghi chú: % tính trên số từ đã hỏi. Nói đạt thì Nghe tính là đạt. Nói và Nghe đều chưa được thì không hỏi Đọc, Viết (tính chưa đạt).']);
+  const words = [['STT', 'Chủ đề', 'Từ', 'Nghĩa', 'Nguồn', 'Kết luận', 'Nói', 'Điểm máy', 'Mochi nghe được', 'Cách nghe', 'Bố mẹ xác nhận', 'Nghe', 'Bé chọn khi nghe', 'Viết', 'Bé gõ', 'Đọc', 'Bé chọn khi đọc', 'Bé bấm "chưa biết"', 'Lúc làm']];
+  KT.W.forEach((row, i) => { const r = W[i] || {}, f = r.f;
+    words.push([i + 1, KT.G[row[2]], row[0], row[1], SRC[row[5]] || row[5], ktVerdict(r), f ? yn(r.S) : '', r.sc != null ? r.sc : '', r.h || '', ENG[r.eng] || r.eng || '', f ? (r.pc ? 'Có' : 'Chưa') : '',
+      f ? (r.S === 1 ? 'Đạt (suy ra từ Nói)' : r.nl ? 'Không hỏi (máy không đọc được)' : yn(r.L)) : '', r.lc && r.L !== 1 ? r.lc : '',
+      f ? (r.W == null ? 'Không hỏi' : yn(r.W)) : '', r.wt || '', f ? (r.R == null ? 'Không hỏi' : yn(r.R)) : '', r.rc && r.R !== 1 ? r.rc : '', r.unk ? 'Có' : '', f ? ktTime(r.t) : '']); });
+  const sents = [['STT', 'Bố mẹ hỏi / gợi ý', 'Đáp án mẫu', 'Từ kiểm tra', 'Kết quả', 'Điểm máy', 'Mochi nghe được', 'Bé bấm "chưa nói được"', 'Lúc làm']];
+  KT.C.forEach((q, c) => { const r = C[c] || {}; sents.push([c + 1, q[0], q[1], q[2], r.f ? (r.ok === 1 ? 'Đúng' : r.ok ? 'Gần đúng' : 'Sai') : 'Chưa hỏi', r.sc != null ? r.sc : '', r.h || '', r.unk ? 'Có' : '', r.f ? ktTime(r.t) : '']); });
+  const EV = { noi: 'Chấm xong', 'im-lang': 'Không nghe thấy tiếng', loi: 'Lỗi', tai: 'Bắt đầu tải đôi tai', 'tai-xong': 'Tải xong đôi tai', 'tai-loi': 'Tải đôi tai lỗi', 'bo-me-sua': 'Bố mẹ sửa là đúng' };
+  const ml = [['Lúc', 'Thiết bị', 'Sự kiện', 'Từ/câu', 'Cách nghe', 'Thời gian chấm (ms)', 'Điểm', 'Mochi nghe được', 'Lỗi', 'Trong bài kiểm tra']];
+  (S.ml || []).forEach(e => ml.push([ktTime(e.t), e.dv === 'dt' ? 'Điện thoại/máy tính bảng' : 'Máy tính', EV[e.ev] || e.ev, e.a || '', ENG[e.eng] || e.eng || '', e.ms != null ? e.ms : '', e.sc != null ? e.sc : '', e.h || '', e.err || '', e.kt ? 'Có' : '']));
+  ml.push([], ['Thông tin máy', navigator.userAgent]);
+  const sheets = [['Tổng hợp', xSheet(sum, [30, 10, 10, 10, 10, 10, 10, 11, 9, 9, 9, 9], 0)], ['Từ vựng', xSheet(words, [6, 22, 18, 22, 18, 20, 10, 9, 22, 16, 10, 20, 16, 10, 16, 10, 16, 10, 17])],
+    ['Mẫu câu', xSheet(sents, [6, 50, 40, 26, 11, 9, 30, 12, 17])], ['Nhật ký micro', xSheet(ml, [17, 14, 22, 22, 16, 12, 8, 30, 40, 10])]];
+  const ns = 'http://schemas.openxmlformats.org/', X = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
+  return zipStore([
+    ['[Content_Types].xml', `${X}<Types xmlns="${ns}package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/><Override PartName="/xl/workbook.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet.main+xml"/><Override PartName="/xl/styles.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.styles+xml"/>${sheets.map((s, i) => `<Override PartName="/xl/worksheets/sheet${i + 1}.xml" ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.worksheet+xml"/>`).join('')}</Types>`],
+    ['_rels/.rels', `${X}<Relationships xmlns="${ns}package/2006/relationships"><Relationship Id="rId1" Type="${ns}officeDocument/2006/relationships/officeDocument" Target="xl/workbook.xml"/></Relationships>`],
+    ['xl/workbook.xml', `${X}<workbook xmlns="${ns}spreadsheetml/2006/main" xmlns:r="${ns}officeDocument/2006/relationships"><sheets>${sheets.map((s, i) => `<sheet name="${xEsc(s[0])}" sheetId="${i + 1}" r:id="rId${i + 1}"/>`).join('')}</sheets></workbook>`],
+    ['xl/_rels/workbook.xml.rels', `${X}<Relationships xmlns="${ns}package/2006/relationships">${sheets.map((s, i) => `<Relationship Id="rId${i + 1}" Type="${ns}officeDocument/2006/relationships/worksheet" Target="worksheets/sheet${i + 1}.xml"/>`).join('')}<Relationship Id="rId${sheets.length + 1}" Type="${ns}officeDocument/2006/relationships/styles" Target="styles.xml"/></Relationships>`],
+    ['xl/styles.xml', `${X}<styleSheet xmlns="${ns}spreadsheetml/2006/main"><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><name val="Calibri"/></font></fonts><fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills><borders count="1"><border><left/><right/><top/><bottom/><diagonal/></border></borders><cellStyleXfs count="1"><xf numFmtId="0" fontId="0" fillId="0" borderId="0"/></cellStyleXfs><cellXfs count="2"><xf numFmtId="0" fontId="0" fillId="0" borderId="0" xfId="0"/><xf numFmtId="0" fontId="1" fillId="0" borderId="0" xfId="0" applyFont="1"/></cellXfs><cellStyles count="1"><cellStyle name="Normal" xfId="0" builtinId="0"/></cellStyles></styleSheet>`]
+  ].concat(sheets.map((s, i) => [`xl/worksheets/sheet${i + 1}.xml`, s[1]])));
+}
+
 go(home);
 })();
 </script>
